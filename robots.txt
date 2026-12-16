@@ -4,3 +4,4 @@ Disallow: /preview/
 Disallow: /dashboard
 Disallow: /_next
 
+Sitemap: https://nkusherr1.online/sitemap.xml

@@ -1,1 +1,332 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>feed</title></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Sherr1.log</title>
+<link>https://nkusherr1.online/</link>
+<atom:link href="https://nkusherr1.online/feed" rel="self" type="application/rss+xml"/>
+<description>Undergraduate at Nankai University. Notes on extremal graph theory, additive combinatorics, and the Steklov eigenvalue.</description>
+<language>zh-CN</language>
+<managingEditor>nkuSherr1@nankai.edu.cn (Sherr1 Young)</managingEditor>
+<lastBuildDate>Fri, 25 Sep 2026 12:00:00 GMT</lastBuildDate>
+<item>
+<title>拟阵笔记</title>
+<link>https://nkusherr1.online/posts/graph-theory/matroid-notes/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/graph-theory/matroid-notes/</guid>
+<pubDate>Fri, 25 Sep 2026 12:00:00 GMT</pubDate>
+<category>Graph Theory</category>
+<description>Ardila’s matroid course, rewritten by topic: independence, duality, flats, minors, and representability.</description>
+</item>
+<item>
+<title>Matroid Theory</title>
+<link>https://nkusherr1.online/notes/11/</link>
+<guid isPermaLink="true">https://nkusherr1.online/notes/11/</guid>
+<pubDate>Fri, 25 Sep 2026 12:00:00 GMT</pubDate>
+<category>Notes</category>
+<description>Matroid Theory notes, arranged from Federico Ardila&apos;s 2007 lectures. Matroid notes (PDF) Read on the site</description>
+</item>
+<item>
+<title>Fourier Analysis</title>
+<link>https://nkusherr1.online/notes/10/</link>
+<guid isPermaLink="true">https://nkusherr1.online/notes/10/</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 GMT</pubDate>
+<category>Notes</category>
+<description>Fourier Analysis notes, rewritten from the Nankai lectures. Fourier Analysis notes (PDF) Read on the site</description>
+</item>
+<item>
+<title>傅里叶分析笔记</title>
+<link>https://nkusherr1.online/posts/analysis/fa-notes/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/analysis/fa-notes/</guid>
+<pubDate>Thu, 24 Sep 2026 12:00:00 GMT</pubDate>
+<category>Analysis</category>
+<description>Notes from Chen Ting’s Fourier analysis lectures: Lp, the maximal function, the transform, and tempered distributions.</description>
+</item>
+<item>
+<title>Manifolds</title>
+<link>https://nkusherr1.online/notes/9/</link>
+<guid isPermaLink="true">https://nkusherr1.online/notes/9/</guid>
+<pubDate>Thu, 24 Sep 2026 12:00:00 GMT</pubDate>
+<category>Notes</category>
+<description>Manifolds notes. Manifolds notes (PDF) Read on the site</description>
+</item>
+<item>
+<title>流形笔记</title>
+<link>https://nkusherr1.online/posts/analysis/mfld-notes/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/analysis/mfld-notes/</guid>
+<pubDate>Thu, 24 Sep 2026 07:00:00 GMT</pubDate>
+<category>Analysis</category>
+<description>Topological and smooth manifolds, examples, paracompactness, products, and quotients.</description>
+</item>
+<item>
+<title>通有 Steklov 特征函数与边权的局部变分</title>
+<link>https://nkusherr1.online/posts/research/steklov-local-variation/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/research/steklov-local-variation/</guid>
+<pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+<category>Research</category>
+<description>Series index: polynomial avoidance, the rank formula, tree coordinates, and positive realization.</description>
+</item>
+<item>
+<title>从带权图到流形测地线</title>
+<link>https://nkusherr1.online/posts/research/graph-highway-metric/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/research/graph-highway-metric/</guid>
+<pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+<category>Research</category>
+<description>Series index: the isometric obstruction, the highway metric, and the tube theorem.</description>
+</item>
+<item>
+<title>图的三维增厚</title>
+<link>https://nkusherr1.online/posts/research/graph-thickening/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/research/graph-thickening/</guid>
+<pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+<category>Research</category>
+<description>A 3-dimensional thickening usually creates shortcuts that the graph does not have.</description>
+</item>
+<item>
+<title>图上 Steklov 特征函数的通有性质</title>
+<link>https://nkusherr1.online/posts/research/steklov-generic-properties/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/research/steklov-generic-properties/</guid>
+<pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+<category>Research</category>
+<description>Series index: boundary injectivity, vertex Morse, extrema, and nodal domains.</description>
+</item>
+<item>
+<title>LaTeX 模板：作业盒子与笔记侧栏</title>
+<link>https://nkusherr1.online/posts/latex/nk-templates/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/latex/nk-templates/</guid>
+<pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
+<category>LaTeX</category>
+<description>Homework boxes, notes side-bars, and a textbook class for lecture notes.</description>
+</item>
+<item>
+<title>Szemerédi 图正则性引理</title>
+<link>https://nkusherr1.online/posts/seminar/szemeredi-regularity/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/seminar/szemeredi-regularity/</guid>
+<pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
+<category>Seminar</category>
+<description>Notes on Szemerédi’s graph regularity lemma: density, energy, and the tower bound.</description>
+</item>
+<item>
+<title>Additive Combinatorics — Sequence Problems</title>
+<link>https://nkusherr1.online/posts/seminar/additive-combinatorics-sequences/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/seminar/additive-combinatorics-sequences/</guid>
+<pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+<category>Seminar</category>
+<description>Notes on sequence problems in additive combinatorics.</description>
+</item>
+<item>
+<title>Notes on Csaba’s Proof — Remarks</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/csaba-notes-2/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/csaba-notes-2/</guid>
+<pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Personal notes and improvements on Csaba’s Ramsey–Turán paper.</description>
+</item>
+<item>
+<title>Notes on Csaba’s Proof — Understanding and Improvements</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/csaba-notes-1/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/csaba-notes-1/</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Personal notes and improvements on Csaba’s Ramsey–Turán paper.</description>
+</item>
+<item>
+<title>K₄ Ramsey–Turán V — Improvements</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-5/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-5/</guid>
+<pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Course report on the Ramsey–Turán problem for K₄, split by section.</description>
+</item>
+<item>
+<title>K₄ Ramsey–Turán III — Proof, Steps 1–3</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-3/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-3/</guid>
+<pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Course report on the Ramsey–Turán problem for K₄, split by section.</description>
+</item>
+<item>
+<title>K₄ Ramsey–Turán IV — Proof, Steps 4–5</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-4/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-4/</guid>
+<pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Course report on the Ramsey–Turán problem for K₄, split by section.</description>
+</item>
+<item>
+<title>K₄ Ramsey–Turán II — Tools</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-2/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-2/</guid>
+<pubDate>Fri, 12 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Course report on the Ramsey–Turán problem for K₄, split by section.</description>
+</item>
+<item>
+<title>K₄ Ramsey–Turán I — Survey</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-1/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/k4-ramsey-turan-1/</guid>
+<pubDate>Thu, 11 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Course report on the Ramsey–Turán problem for K₄, split by section.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 13</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw13/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw13/</guid>
+<pubDate>Tue, 09 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Final stretch of modern graph theory assignments.</description>
+</item>
+<item>
+<title>Financial Engineering — Homework 7</title>
+<link>https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw7/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw7/</guid>
+<pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
+<category>Financial Engineering</category>
+<description>Final homework for financial engineering.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 12</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw12/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw12/</guid>
+<pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Homework on extremal and structural graph theory.</description>
+</item>
+<item>
+<title>Financial Engineering — Homework 6</title>
+<link>https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw6/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw6/</guid>
+<pubDate>Tue, 26 May 2026 00:00:00 GMT</pubDate>
+<category>Financial Engineering</category>
+<description>Advanced financial engineering homework.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 11</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw11/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw11/</guid>
+<pubDate>Tue, 26 May 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Szemerédi-type arguments in graph theory.</description>
+</item>
+<item>
+<title>Financial Engineering — Homework 5</title>
+<link>https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw5/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw5/</guid>
+<pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
+<category>Financial Engineering</category>
+<description>Financial engineering problem set.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 10</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw10/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw10/</guid>
+<pubDate>Tue, 19 May 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Regular pairs and bipartite subgraphs.</description>
+</item>
+<item>
+<title>Financial Engineering — Homework 4</title>
+<link>https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw4/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw4/</guid>
+<pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
+<category>Financial Engineering</category>
+<description>Portfolio hedging and stochastic models.</description>
+</item>
+<item>
+<title>Operations Research — Transportation Problem</title>
+<link>https://nkusherr1.online/posts/operations-research/operations-research-transportation/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/operations-research/operations-research-transportation/</guid>
+<pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate>
+<category>Operations Research</category>
+<description>Tableau method for the transportation problem.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 9</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw9/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw9/</guid>
+<pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Problem set on graph parameters.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 8</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw8/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw8/</guid>
+<pubDate>Tue, 28 Apr 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Advanced topics in modern graph theory.</description>
+</item>
+<item>
+<title>Financial Engineering — Homework 2</title>
+<link>https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw2/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw2/</guid>
+<pubDate>Mon, 27 Apr 2026 00:00:00 GMT</pubDate>
+<category>Financial Engineering</category>
+<description>Financial engineering exercises on derivatives.</description>
+</item>
+<item>
+<title>Financial Engineering — Homework 3</title>
+<link>https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw3/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/financial-engineering/financial-engineering-hw3/</guid>
+<pubDate>Mon, 27 Apr 2026 00:00:00 GMT</pubDate>
+<category>Financial Engineering</category>
+<description>Options pricing and risk management problems.</description>
+</item>
+<item>
+<title>Modern Graph Theory — Homework 7</title>
+<link>https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw7/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/modern-graph-theory/modern-graph-theory-hw7/</guid>
+<pubDate>Tue, 21 Apr 2026 00:00:00 GMT</pubDate>
+<category>Modern Graph Theory</category>
+<description>Graph structure and counting arguments.</description>
+</item>
+<item>
+<title>Differential Geometry — Midterm Review</title>
+<link>https://nkusherr1.online/posts/analysis/differential-geometry-review/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/analysis/differential-geometry-review/</guid>
+<pubDate>Mon, 20 Apr 2026 00:00:00 GMT</pubDate>
+<category>Analysis</category>
+<description>Midterm reviewing notes for differential geometry.</description>
+</item>
+<item>
+<title>Differential Geometry — Homework II</title>
+<link>https://nkusherr1.online/posts/analysis/differential-geometry-hw-b/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/analysis/differential-geometry-hw-b/</guid>
+<pubDate>Wed, 15 Apr 2026 00:00:00 GMT</pubDate>
+<category>Analysis</category>
+<description>Differential geometry homework set II.</description>
+</item>
+<item>
+<title>Operations Research — Homework 5</title>
+<link>https://nkusherr1.online/posts/operations-research/operations-research-hw5/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/operations-research/operations-research-hw5/</guid>
+<pubDate>Wed, 15 Apr 2026 00:00:00 GMT</pubDate>
+<category>Operations Research</category>
+<description>Operations research unit 5 exercises.</description>
+</item>
+<item>
+<title>Triangle-Intersecting Families III</title>
+<link>https://nkusherr1.online/posts/seminar/triangle-intersecting-3/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/seminar/triangle-intersecting-3/</guid>
+<pubDate>Tue, 14 Apr 2026 00:00:00 GMT</pubDate>
+<category>Seminar</category>
+<description>Reading notes on triangle-intersecting families of graphs.</description>
+</item>
+<item>
+<title>Triangle-Intersecting Families II</title>
+<link>https://nkusherr1.online/posts/seminar/triangle-intersecting-2/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/seminar/triangle-intersecting-2/</guid>
+<pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
+<category>Seminar</category>
+<description>Reading notes on triangle-intersecting families of graphs.</description>
+</item>
+<item>
+<title>Triangle-Intersecting Families I</title>
+<link>https://nkusherr1.online/posts/seminar/triangle-intersecting-1/</link>
+<guid isPermaLink="true">https://nkusherr1.online/posts/seminar/triangle-intersecting-1/</guid>
+<pubDate>Sun, 12 Apr 2026 00:00:00 GMT</pubDate>
+<category>Seminar</category>
+<description>Reading notes on triangle-intersecting families of graphs.</description>
+</item>
+</channel>
+</rss>
