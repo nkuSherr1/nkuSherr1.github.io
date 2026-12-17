@@ -1,11 +1,11 @@
 1:"$Sreact.fragment"
-2:I[28856,["1433","static/chunks/5da11c83-22ed8340ae03271b.js","4266","static/chunks/cb69f5e5-38b1876d0364eabd.js","6618","static/chunks/962d60d4-2f97a7306ab44fe1.js","3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","9823","static/chunks/9823-752ded14ff1fc8ed.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","7515","static/chunks/7515-0c93eb90f06cfc49.js","6480","static/chunks/6480-b6c8f5836b943902.js","3506","static/chunks/3506-639c9b819e6097ea.js","9359","static/chunks/9359-60d2d1bda9618db3.js","943","static/chunks/943-e94be4a59502ba15.js","54","static/chunks/54-8b1b2030ec661343.js","3442","static/chunks/3442-b02f67c52bc21b33.js","7404","static/chunks/7404-9397f040ad174577.js","6407","static/chunks/6407-8c126658ecad0efb.js","6604","static/chunks/6604-9b94c643bc752c16.js","5453","static/chunks/5453-1c0b57ba019ddab7.js","8773","static/chunks/8773-934b5bf44c7f6a8a.js","9352","static/chunks/9352-8bd04c7a92b8c94f.js","7846","static/chunks/7846-4eba44fa221868b4.js","1934","static/chunks/1934-0a3e5074c8db7aa0.js","8952","static/chunks/8952-2003043615e1e8f3.js","4707","static/chunks/4707-ba9efab7d929acb0.js","6954","static/chunks/6954-7f08e3e495b0916f.js","5866","static/chunks/5866-ce362df8b3a7d3f8.js","4374","static/chunks/app/%5Blocale%5D/posts/(post-detail)/%5Bcategory%5D/%5Bslug%5D/page-4e6bfb11b54feb14.js"],"MainMarkdown",1]
+2:I[28856,["1433","static/chunks/5da11c83-22ed8340ae03271b.js","4266","static/chunks/cb69f5e5-38b1876d0364eabd.js","6618","static/chunks/962d60d4-2f97a7306ab44fe1.js","3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","9823","static/chunks/9823-752ded14ff1fc8ed.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","7515","static/chunks/7515-6533e3f4c74944ed.js","6480","static/chunks/6480-b6c8f5836b943902.js","3506","static/chunks/3506-639c9b819e6097ea.js","9359","static/chunks/9359-757c0d4b7d9389cf.js","943","static/chunks/943-e94be4a59502ba15.js","54","static/chunks/54-8b1b2030ec661343.js","3442","static/chunks/3442-b02f67c52bc21b33.js","7404","static/chunks/7404-9397f040ad174577.js","6407","static/chunks/6407-8c126658ecad0efb.js","6604","static/chunks/6604-9b94c643bc752c16.js","5453","static/chunks/5453-1c0b57ba019ddab7.js","8773","static/chunks/8773-934b5bf44c7f6a8a.js","9352","static/chunks/9352-8bd04c7a92b8c94f.js","7846","static/chunks/7846-4eba44fa221868b4.js","1934","static/chunks/1934-0a3e5074c8db7aa0.js","8952","static/chunks/8952-71d8c125e0a37b27.js","4707","static/chunks/4707-ba9efab7d929acb0.js","6954","static/chunks/6954-7f08e3e495b0916f.js","5866","static/chunks/5866-ce362df8b3a7d3f8.js","4374","static/chunks/app/%5Blocale%5D/posts/(post-detail)/%5Bcategory%5D/%5Bslug%5D/page-be4467780d9cf281.js"],"MainMarkdown",1]
 8:I[87071,[],"OutletBoundary"]
 9:"$Sreact.suspense"
 :HL["/_next/static/css/90c7fe74d75f9368.css","style"]
 :HL["/_next/static/css/5b0af14c2fdbd7f4.css","style"]
 :HL["/_next/static/css/e990d6bfce8f7934.css","style"]
-3:T2273,这是 [拟阵笔记](/posts/graph-theory/matroid-notes/) 的一章。 上一篇是 [对偶](/posts/graph-theory/matroid-duality/)，下一篇是 [平坦集与几何格](/posts/graph-theory/matroid-flats/)。
+3:T227e,这是 [拟阵笔记](/posts/graph-theory/matroid-notes/) 的一章。 上一篇是 [对偶](/posts/graph-theory/matroid-duality/)，下一篇是 [平坦集与几何格](/posts/graph-theory/matroid-flats/)。
 
 ## Rank and closure
 
@@ -90,16 +90,16 @@ gives $r(X)=r(I)=\lvert I\rvert$, which is the matroid rank of $X$.
 
 **Definition（Closure）.** The closure of $X\subseteq E$ is
 \[
-\overline(X)=\{x\in E:\ r(X\cup\{x\})=r(X)\}.
+\overline{X}=\{x\in E:\ r(X\cup\{x\})=r(X)\}.
 \]
 
 This is “span, for matroids”. It satisfies the Kuratowski closure
 axioms, plus the MacLane–Steinitz exchange axiom:
 
-1. $X\subseteq\overline(X)$;
-2. $X\subseteq Y$ implies $\overline(X)\subseteq\overline(Y)$;
-3. $\overline(\overline(X))=\overline(X)$;
-4. if $x\in\overline(X\cup\{y\})$ and $x\notin\overline(X)$, then $y\in\overline(X\cup\{x\})$.
+1. $X\subseteq\overline{X}$;
+2. $X\subseteq Y$ implies $\overline{X}\subseteq\overline{Y}$;
+3. $\overline{\overline(X)}=\overline{X}$;
+4. if $x\in\overline{X\cup\{y\}}$ and $x\notin\overline{X}$, then $y\in\overline{X\cup\{x\}}$.
 
 Analogues: topological closure, linear span, the vertices generating a
 connected subgraph.
@@ -113,69 +113,69 @@ $X\cup\{x\}$.
 *Proof.* (CL1) is  together with $r(X\cup\{x\})=r(X)$
 when $x\in X$.
 
-(CL2). Let $X\subseteq Y$ and $x\in\overline(X)$, so $r(X\cup\{x\})=r(X)$.
+(CL2). Let $X\subseteq Y$ and $x\in\overline{X}$, so $r(X\cup\{x\})=r(X)$.
 Let $B$ be a basis of $X$; then $B$ is also a basis of $X\cup\{x\}$, i.e.\
 $B\cup\{x\}$ is dependent. Extend $B$ to a basis $C$ of $Y\cup\{x\}$.
 Then $x\notin C$ (else $B\cup\{x\}$ would be independent), so $C\subseteq Y$
 and $r(Y)\ge\lvert C\rvert=r(Y\cup\{x\})$. Thus $r(Y)=r(Y\cup\{x\})$ and
-$x\in\overline(Y)$.
+$x\in\overline{Y}$.
 
-(CL3). Always $X\subseteq\overline(X)\subseteq\overline(\overline(X))$. If
-$x\in\overline(\overline(X))$ then $r(\overline(X)\cup\{x\})=r(\overline(X))$.
+(CL3). Always $X\subseteq\overline{X}\subseteq\overline{\overline(X)}$. If
+$x\in\overline{\overline(X)}$ then $r(\overline{X}\cup\{x\})=r(\overline{X})$.
 The local rank lemma  gives
-$r(\overline(X))=r(X)$, because $r(X\cup\{y\})=r(X)$ for every
-$y\in\overline(X)$. Hence $r(X\cup\{x\})=r(X)$ and $x\in\overline(X)$.
+$r(\overline{X})=r(X)$, because $r(X\cup\{y\})=r(X)$ for every
+$y\in\overline{X}$. Hence $r(X\cup\{x\})=r(X)$ and $x\in\overline{X}$.
 
-(CL4). Suppose $y\in\overline(X\cup\{x\})$ and $y\notin\overline(X)$. Then
+(CL4). Suppose $y\in\overline{X\cup\{x\}}$ and $y\notin\overline{X}$. Then
 $r(X\cup\{x,y\})=r(X\cup\{x\})$ and $r(X\cup\{y\})=r(X)+1$. Therefore
 \[
 r(X\cup\{x,y\})=r(X\cup\{x\})\le r(X)+1=r(X\cup\{y\}),
 \]
-so $r(X\cup\{x\})=r(X\cup\{y\})$ and $x\in\overline(X\cup\{y\})$.
+so $r(X\cup\{x\})=r(X\cup\{y\})$ and $x\in\overline{X\cup\{y\}}$.
 
 **Theorem.** A map $\overline\colon 2^{E}\to 2^{E}$ is the closure operator of a matroid on
 $E$ if and only if it satisfies (CL1)–(CL4).
 
-*Proof.* Given $\overline$, declare $I$ independent if $x\notin\overline(I\setminus\{x\})$ for
+*Proof.* Given $\overline{\,\cdot\,}$, declare $I$ independent if $x\notin\overline{I\setminus\{x\}}$ for
 every $x\in I$.
 
 (I1) is vacuous. (I2): if $I\subseteq J$ with $J$ independent and
 $x\in I$, then $I\setminus\{x\}\subseteq J\setminus\{x\}$, so
-$\overline(I\setminus\{x\})\subseteq\overline(J\setminus\{x\})$ by (CL2), hence
-$x\notin\overline(J\setminus\{x\})$ forces $x\notin\overline(I\setminus\{x\})$.
+$\overline{I\setminus\{x\}}\subseteq\overline{J\setminus\{x\}}$ by (CL2), hence
+$x\notin\overline{J\setminus\{x\}}$ forces $x\notin\overline{I\setminus\{x\}}$.
 
 > *Filled in.* If $I$ is independent and $e\notin I$, then $I\cup\{e\}$ is dependent if
-> and only if $e\in\overline(I)$.
+> and only if $e\in\overline{I}$.
 > 
-> If $e\in\overline(I)$, then $e\in\overline((I\cup\{e\})\setminus\{e\})$, so
+> If $e\in\overline{I}$, then $e\in\overline{(I\cup\{e\})\setminus\{e\}}$, so
 > $I\cup\{e\}$ is dependent. Conversely, if $I\cup\{e\}$ is dependent then
-> some $x\in I\cup\{e\}$ satisfies $x\in\overline((I\cup\{e\})\setminus\{x\})$.
+> some $x\in I\cup\{e\}$ satisfies $x\in\overline{(I\cup\{e\})\setminus\{x\}}$.
 > If $x=e$ we are done. If $x\in I$, then
-> $x\in\overline((I\setminus\{x\})\cup\{e\})$ while
-> $x\notin\overline(I\setminus\{x\})$ (since $I$ is independent). (CL4) yields
-> $e\in\overline((I\setminus\{x\})\cup\{x\})=\overline(I)$.
+> $x\in\overline{(I\setminus\{x\})\cup\{e\}}$ while
+> $x\notin\overline{I\setminus\{x\}}$ (since $I$ is independent). (CL4) yields
+> $e\in\overline{(I\setminus\{x\})\cup\{x\}}=\overline{I}$.
 
 For (I3), let $I,J\in\mathcal{I}$ with $\lvert I\rvert<\lvert J\rvert$, and suppose
 $I\cup\{j\}$ is dependent for every $j\in J\setminus I$. The lemma gives
-$J\setminus I\subseteq\overline(I)$, hence $J\subseteq\overline(I)$ by (CL1).
+$J\setminus I\subseteq\overline{I}$, hence $J\subseteq\overline{I}$ by (CL1).
 Independence of $J$ says that each $y\in J$ satisfies
-$y\notin\overline(J\setminus\{y\})$. But $J\setminus\{y\}\subseteq\overline(I)$, so
-$\overline(J\setminus\{y\})\subseteq\overline(\overline(I))=\overline(I)$ by (CL2)–(CL3),
-and therefore $y\notin\overline(I)$. This forces $J=\varnothing$, contradicting
+$y\notin\overline{J\setminus\{y\}}$. But $J\setminus\{y\}\subseteq\overline{I}$, so
+$\overline{J\setminus\{y\}}\subseteq\overline{\overline(I)}=\overline{I}$ by (CL2)–(CL3),
+and therefore $y\notin\overline{I}$. This forces $J=\varnothing$, contradicting
 $\lvert J\rvert>\lvert I\rvert$.
 
 The closure of the resulting matroid is the given operator: $e$
 is in the matroid closure of $X$ if and only if $e$ does not enlarge a
-basis of $X$, if and only if $e\in\overline(X)$ by the lemma (applied after
+basis of $X$, if and only if $e\in\overline{X}$ by the lemma (applied after
 extending a basis of $X$ using (CL3)).
 
 **Note.** A closure operator with the exchange property (CL4) is a
 matroid (combinatorial independence). A closure operator with the
 anti-exchange property
 \[
-x\in\overline(X\cup\{y\})\setminus\overline(X)
+x\in\overline{X\cup\{y\}}\setminus\overline{X}
 \Longrightarrow
-y\notin\overline(X\cup\{x\})
+y\notin\overline{X\cup\{x\}}
 \]
 is a convex geometry (combinatorial convexity). The convex hull is the
 motivating example of anti-exchange.
@@ -187,7 +187,7 @@ motivating example of anti-exchange.
 > the middle point is in the hull of the outer two, violating exchange.
 
 > *Supplement.* Two more families of sets, dual to independent sets and circuits. A set
-> $X$ is spanning if $r(X)=r(E)$, equivalently $\overline(X)=E$. The
+> $X$ is spanning if $r(X)=r(E)$, equivalently $\overline{X}=E$. The
 > minimal spanning sets are exactly the bases. A hyperplane is a
 > maximal non-spanning set, equivalently a flat of rank $r(M)-1$; the
 > hyperplanes of $M$ are the complements of the cocircuits. Thus:
@@ -200,7 +200,7 @@ motivating example of anti-exchange.
 > and only if $r(B)=\lvert B\rvert=r(E)$.
 
 
-上一篇：[对偶](/posts/graph-theory/matroid-duality/)。下一篇：[平坦集与几何格](/posts/graph-theory/matroid-flats/)。回到 [目录](/posts/graph-theory/matroid-notes/)。0:{"buildId":"jjsrFbkX0okRsxUBmklH9","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"reading-sheet","children":[["$","nav",null,{"className":"reading-toc","aria-label":"Contents","children":[["$","p",null,{"className":"reading-toc__kicker","children":"contents"}],["$","ol",null,{"className":"reading-toc__list","children":[["$","li","0__rank-and-closure-0",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#0__rank-and-closure","children":[["$","span",null,{"className":"reading-toc__file","aria-hidden":true,"children":"a"}],["$","span",null,{"className":"reading-toc__label","children":"Rank and closure"}]]}]}],["$","li","1__rank-1",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#1__rank","children":[["$","span",null,{"className":"reading-toc__file","aria-hidden":true,"children":"b"}],["$","span",null,{"className":"reading-toc__label","children":"Rank"}]]}]}],["$","li","2__closure-2",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#2__closure","children":[["$","span",null,{"className":"reading-toc__file","aria-hidden":true,"children":"c"}],["$","span",null,{"className":"reading-toc__label","children":"Closure"}]]}]}]]}]]}],["$","div",null,{"className":"reading-sheet__main","data-pagefind-body":true,"children":[["$","header",null,{"className":"reading-cover","children":[["$","span",null,{"className":"reading-cover__mark","aria-hidden":true,"data-pagefind-ignore":true,"children":"a1 · h8"}],["$","p",null,{"className":"reading-cover__kicker","data-pagefind-ignore":true,"children":"graph-theory"}],["$","h1",null,{"className":"reading-cover__title","children":"秩与闭包"}],["$","p",null,{"className":"reading-cover__meta","data-pagefind-ignore":true,"children":"2026.09.25  ·  Graph Theory  ·  Combinatorics / Matroids"}]]}],["$","details",null,{"className":"reading-toc-mobile","data-pagefind-ignore":true,"children":[["$","summary",null,{"children":["目录",["$","span",null,{"className":"reading-toc-mobile__count","children":[3," 节"]}]]}],["$","ol",null,{"children":[["$","li","0__rank-and-closure-0",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#0__rank-and-closure","children":"Rank and closure"}]}],["$","li","1__rank-1",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#1__rank","children":"Rank"}]}],["$","li","2__closure-2",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#2__closure","children":"Closure"}]}]]}]]}],["$","article",null,{"className":"prose article-prose","children":["$","$L2",null,{"allowsScript":true,"value":"$3","className":"min-w-0 overflow-hidden"}]}]]}]]}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
+上一篇：[对偶](/posts/graph-theory/matroid-duality/)。下一篇：[平坦集与几何格](/posts/graph-theory/matroid-flats/)。回到 [目录](/posts/graph-theory/matroid-notes/)。0:{"buildId":"YLjbyRdGMD5eYiHyRYPdg","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"reading-sheet","children":[["$","nav",null,{"className":"reading-toc","aria-label":"Contents","children":[["$","p",null,{"className":"reading-toc__kicker","children":"目录"}],["$","ol",null,{"className":"reading-toc__list","children":[["$","li","0__rank-and-closure-0",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#0__rank-and-closure","children":["$","span",null,{"className":"reading-toc__label","children":"Rank and closure"}]}]}],["$","li","1__rank-1",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#1__rank","children":["$","span",null,{"className":"reading-toc__label","children":"Rank"}]}]}],["$","li","2__closure-2",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#2__closure","children":["$","span",null,{"className":"reading-toc__label","children":"Closure"}]}]}]]}]]}],["$","div",null,{"className":"reading-sheet__main","data-pagefind-body":true,"children":[["$","header",null,{"className":"reading-cover","children":[["$","p",null,{"className":"reading-cover__kicker","data-pagefind-ignore":true,"children":"Graph Theory"}],["$","h1",null,{"className":"reading-cover__title","children":"秩与闭包"}],["$","p",null,{"className":"reading-cover__meta","data-pagefind-ignore":true,"children":[["$","span","2026.09.25",{"children":"2026.09.25"}],["$","span","Combinatorics",{"children":"Combinatorics"}],["$","span","Matroids",{"children":"Matroids"}]]}]]}],["$","details",null,{"className":"reading-toc-mobile","data-pagefind-ignore":true,"children":[["$","summary",null,{"children":["目录",["$","span",null,{"className":"reading-toc-mobile__count","children":[3," 节"]}]]}],["$","ol",null,{"children":[["$","li","0__rank-and-closure-0",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#0__rank-and-closure","children":"Rank and closure"}]}],["$","li","1__rank-1",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#1__rank","children":"Rank"}]}],["$","li","2__closure-2",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#2__closure","children":"Closure"}]}]]}]]}],["$","article",null,{"className":"prose article-prose","children":["$","$L2",null,{"allowsScript":true,"value":"$3","className":"min-w-0 overflow-hidden"}]}]]}]]}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
 4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/90c7fe74d75f9368.css","precedence":"next"}]
 5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5b0af14c2fdbd7f4.css","precedence":"next"}]
 6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}]
