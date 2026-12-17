@@ -1,135 +1,104 @@
 1:"$Sreact.fragment"
-2:I[28856,["1433","static/chunks/5da11c83-22ed8340ae03271b.js","4266","static/chunks/cb69f5e5-38b1876d0364eabd.js","6618","static/chunks/962d60d4-2f97a7306ab44fe1.js","3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","9823","static/chunks/9823-752ded14ff1fc8ed.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","7515","static/chunks/7515-6533e3f4c74944ed.js","6480","static/chunks/6480-b6c8f5836b943902.js","3506","static/chunks/3506-639c9b819e6097ea.js","9359","static/chunks/9359-757c0d4b7d9389cf.js","943","static/chunks/943-e94be4a59502ba15.js","54","static/chunks/54-8b1b2030ec661343.js","3442","static/chunks/3442-b02f67c52bc21b33.js","7404","static/chunks/7404-9397f040ad174577.js","6407","static/chunks/6407-8c126658ecad0efb.js","6604","static/chunks/6604-9b94c643bc752c16.js","5453","static/chunks/5453-1c0b57ba019ddab7.js","8773","static/chunks/8773-934b5bf44c7f6a8a.js","9352","static/chunks/9352-8bd04c7a92b8c94f.js","7846","static/chunks/7846-4eba44fa221868b4.js","1934","static/chunks/1934-0a3e5074c8db7aa0.js","8952","static/chunks/8952-71d8c125e0a37b27.js","4707","static/chunks/4707-ba9efab7d929acb0.js","6954","static/chunks/6954-7f08e3e495b0916f.js","5866","static/chunks/5866-ce362df8b3a7d3f8.js","4374","static/chunks/app/%5Blocale%5D/posts/(post-detail)/%5Bcategory%5D/%5Bslug%5D/page-be4467780d9cf281.js"],"MainMarkdown",1]
-8:I[87071,[],"OutletBoundary"]
-9:"$Sreact.suspense"
-:HL["/_next/static/css/90c7fe74d75f9368.css","style"]
-:HL["/_next/static/css/5b0af14c2fdbd7f4.css","style"]
-:HL["/_next/static/css/e990d6bfce8f7934.css","style"]
-3:T1d0f,## Introduction
-During the process of writing my complex variable paper, since the main content I was dealing with was about the residue theorem, it was inevitable to use contour integrals. At first, I just thought it would be fine to verbally describe what the contour looked like. However, considering that the final exam for Complex Variable II was a paper, I thought it would be better to be more careful. Therefore, I taught myself to draw with LaTeX.
-<!-- 在写复变论文的过程中，因为我写的主要是关于留数定理的内容，避免不了要用围道积分。一开始我只是想口头叙述围道长什么样就好了，但是复变函数II的期末考试就是一篇论文，想想还是更加慎重一点，所以就自学了latex绘图. -->
-
-Latex绘图主要是用**tikz**包
-
-在开头需使用
-
-```latex
-\usepage{tikz}
-```
-
-### Example 1
-在计算欧拉积分时，我们需要考虑如下围道
-
-$$
+6:I[89221,["3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","4769","static/chunks/4769-249bb22c4440c9d4.js","6404","static/chunks/6404-8e35ff1700129c9f.js","4374","static/chunks/app/%5Blocale%5D/posts/(post-detail)/%5Bcategory%5D/%5Bslug%5D/page-a389d99a228f1eb7.js"],"BackToTopFAB"]
+7:I[87071,[],"OutletBoundary"]
+8:"$Sreact.suspense"
+:HL["/_next/static/css/879c4fe73b6fcdc7.css","style"]
+2:T78b9,<h2 id="0__introduction" class="group flex items-center" data-markdown-heading><span>Introduction</span></h2><p>During the process of writing my complex variable paper, since the main content I was dealing with was about the residue theorem, it was inevitable to use contour integrals. At first, I just thought it would be fine to verbally describe what the contour looked like. However, considering that the final exam for Complex Variable II was a paper, I thought it would be better to be more careful. Therefore, I taught myself to draw with LaTeX.
+</p><p>Latex绘图主要是用<strong>tikz</strong>包</p><p>在开头需使用</p><pre><code class="lang-latex">\usepage{tikz}
+</code></pre>
+<h3 id="1__example-1" class="group flex items-center" data-markdown-heading><span>Example 1</span></h3><p>在计算欧拉积分时，我们需要考虑如下围道</p><div class="scrollbar-none overflow-auto"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi mathvariant="normal">Γ</mi><mo>ˉ</mo></mover><mo>=</mo><msub><mi mathvariant="normal">Γ</mi><mn>1</mn></msub><mo>∪</mo><msub><mi mathvariant="normal">Γ</mi><mn>2</mn></msub><mo>∪</mo><msub><mi mathvariant="normal">Γ</mi><mn>3</mn></msub><mo>∪</mo><msub><mi mathvariant="normal">Γ</mi><mn>4</mn></msub><mrow><mo fence="true">{</mo><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi mathvariant="normal">Γ</mi><mn>1</mn></msub><mo>:</mo><mrow><mo fence="true">{</mo><mi>z</mi><mi mathvariant="normal">∣</mi><mi>r</mi><mo>≤</mo><mi>z</mi><mo>≤</mo><mi>R</mi><mo fence="true">}</mo></mrow></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi mathvariant="normal">Γ</mi><mn>2</mn></msub><mo>:</mo><mrow><mo fence="true">{</mo><mi>z</mi><mi mathvariant="normal">∣</mi><mi>z</mi><mo>=</mo><mi>R</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><mo separator="true">,</mo><mn>0</mn><mo>≤</mo><mi>θ</mi><mo>≤</mo><mi>α</mi><mo fence="true">}</mo></mrow></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi mathvariant="normal">Γ</mi><mn>3</mn></msub><mo>:</mo><mrow><mo fence="true">{</mo><mi>z</mi><mi mathvariant="normal">∣</mi><mi>z</mi><mo>=</mo><mi>l</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>α</mi></mrow></msup><mo separator="true">,</mo><mi>R</mi><mo>≥</mo><mi>θ</mi><mo>≥</mo><mi>r</mi><mo fence="true">}</mo></mrow></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><msub><mi mathvariant="normal">Γ</mi><mn>4</mn></msub><mo>:</mo><mrow><mo fence="true">{</mo><mi>z</mi><mi mathvariant="normal">∣</mi><mi>z</mi><mo>=</mo><mi>r</mi><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><mo separator="true">,</mo><mi>α</mi><mo>≥</mo><mi>θ</mi><mo>≥</mo><mn>0</mn><mo fence="true">}</mo></mrow></mrow></mstyle></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">
 \bar{\Gamma}=\Gamma_1\cup\Gamma_2\cup\Gamma_3\cup\Gamma_4
 
 \left\{
-	\begin{aligned}
-		&\Gamma_1:\left\{z|r\leq z\leq R\right\}\\
-		&\Gamma_2:\left\{z|z=Re^{i\theta},0\leq\theta\leq\alpha\right\}\\
-		&\Gamma_3:\left\{z|z=le^{i\alpha},R\geq\theta\geq r\right\}\\
-		&\Gamma_4:\left\{z|z=re^{i\theta},\alpha\geq\theta\geq0\right\}
-	\end{aligned}
-	\right.
-$$
-
-围道示意图如下：
-
-![围道示意图 1](/img/in-post/math/LatexDrawing/1.png)
-
-具体的 Latex 代码如下：
-
-```latex
-\begin{center}
-	\begin{tikzpicture}[>={Stealth[length=0.3cm]},
-		decoration={markings,
-		mark= at position .1 with {\arrow{<}},
-		mark= at position .45 with {\arrow{<}},
-		mark= at position .83 with {\arrow{<}},
-		}
-	]
-		\def\angle{40}
-		\def\bigradius{5}
-		\def\littleradius{1}
-		\filldraw[postaction = {decorate}, thick ,fill=gray!40]
-			(\angle:\littleradius) node[right]{$\epsilon$}
-			-- (\angle:\bigradius) node[right]{$R$}
-			arc(\angle:0:\bigradius) node[below]{$R$}
-			-- (\littleradius,0) node[below]{$\epsilon$}
-			arc (0:\angle:\littleradius) -- cycle;
-
-		\draw[dashed,thick] (0,0) node[xshift=15pt, yshift=6pt]{$\theta$} -- (\angle:\littleradius);
-		\node at(3,-0.3){$\Gamma_1$};
-		\node at(5,2){$\Gamma_2$};
-		\node at(2.5,2.5){$\Gamma_3$};
-		\node at(1.5,0.5){$\Gamma_4$};
-		\draw[-Latex] (-0.1*\bigradius,0) -- (1.2*\bigradius,0) node[below]{$x$} ;
-		\draw[-Latex] (0,-0.1*\bigradius) -- (0,4) node[right]{$iy$};
-	\end{tikzpicture}
-\end{center}
-```
-
-### Example 2
-在计算高斯积分时，我们可以考虑一种不同于课本方式的围道计算，如下图所示：
-
-![围道示意图 2](/img/in-post/math/LatexDrawing/2.png)
-
-具体的 Latex 代码如下：
-
-```latex
-\begin{center}
-	\begin{tikzpicture}
-		\def\gap{0.2}
-		\def\bigradius{3}
-		\def\littleradius{0.5}
-		% Axes
-
-		\draw[->](-1,-3) -- (5,3) -- (3,3) -- (-3,-3) -- (-1,-3) --cycle;
-		\fill[gray!40](-1,-3) -- (5,3) -- (3,3) -- (-3,-3) -- (-1,-3) --cycle;
-
-
-		\draw [thick,->] (-4, 0) -- (6,0);
-		\draw [thick,->] (0, -4) -- (0,4);
-
-		\node at (0.5,4){$iy$};
-		\node at (6.2,0.3){$x$};
-		\node at (1.3,-1.3){$\Gamma_1$};
-		\node at (4,3.3){$\Gamma_2$};
-		\node at (1.1,1.6){$\Gamma_3$};
-		\node at (-2,-3.3){$\Gamma_4$};
-		\draw(1,0) node[shape=circle,draw,inner sep=1pt]{};
-		\node at (1.2,0.3){$\frac{1}{2}$};
-		\draw(3,0) node[shape=circle,draw,inner sep=1pt]{};
-		\node at (3.2,-0.3){$R$};
-		\draw(5,0) node[shape=circle,draw,inner sep=1pt]{};
-		\node at (5.2,-0.3){$R+1$};
-		\draw(0,3) node[shape=circle,draw,inner sep=1pt]{};
-		\node at (0.3,3.3){$iR$};
-		\draw[dashed, thick] (0,3)--(3,3)--(3,0);
-		\draw[dashed, thick] (5,0)--(5,3);
-		%\draw[fill=gray,domain=-3:3]plot({\x-2},\x);
-
-	\end{tikzpicture}
-\end{center}
-```
-
-### Example 3
-在计算高斯积分时，我们发现可以对高斯积分进行推广，进而得到 $e^{-a\sqrt{\pi}}$ 的拉普拉斯逆变换，在计算中，我们需要考虑如下图所示的积分围道：
-
-![围道示意图 3](/img/in-post/math/LatexDrawing/3.png)
-
-具体的 Latex 代码如下：
-
-```latex
-\begin{center}
-	\begin{tikzpicture}[>={Stealth[length=0.3cm]},
+    \begin{aligned}
+        &amp;\Gamma_1:\left\{z|r\leq z\leq R\right\}\\
+        &amp;\Gamma_2:\left\{z|z=Re^{i\theta},0\leq\theta\leq\alpha\right\}\\
+        &amp;\Gamma_3:\left\{z|z=le^{i\alpha},R\geq\theta\geq r\right\}\\
+        &amp;\Gamma_4:\left\{z|z=re^{i\theta},\alpha\geq\theta\geq0\right\}
+    \end{aligned}
+    \right.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8201em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">Γ</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:6.1529em;vertical-align:-2.8264em;"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen"><span class="delimsizing mult"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.25em;"><span style="top:-1.366em;"><span class="pstrut" style="height:3.216em;"></span><span class="delimsizinginner delim-size4"><span>⎩</span></span></span><span style="top:-1.358em;"><span class="pstrut" style="height:3.216em;"></span><span style="height:1.216em;width:0.8889em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.8889em" height="1.216em" style="width:0.8889em" viewBox="0 0 888.89 1216" preserveAspectRatio="xMinYMin"><path d="M384 0 H504 V1216 H384z M384 0 H504 V1216 H384z"/></svg></span></span><span style="top:-3.216em;"><span class="pstrut" style="height:3.216em;"></span><span class="delimsizinginner delim-size4"><span>⎨</span></span></span><span style="top:-4.358em;"><span class="pstrut" style="height:3.216em;"></span><span style="height:1.216em;width:0.8889em;"><svg xmlns="http://www.w3.org/2000/svg" width="0.8889em" height="1.216em" style="width:0.8889em" viewBox="0 0 888.89 1216" preserveAspectRatio="xMinYMin"><path d="M384 0 H504 V1216 H384z M384 0 H504 V1216 H384z"/></svg></span></span><span style="top:-5.566em;"><span class="pstrut" style="height:3.216em;"></span><span class="delimsizinginner delim-size4"><span>⎧</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.75em;"><span></span></span></span></span></span></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.3264em;"><span style="top:-5.3855em;"><span class="pstrut" style="height:2.8991em;"></span><span class="mord"></span></span><span style="top:-3.8264em;"><span class="pstrut" style="height:2.8991em;"></span><span class="mord"></span></span><span style="top:-2.2918em;"><span class="pstrut" style="height:2.8991em;"></span><span class="mord"></span></span><span style="top:-0.7327em;"><span class="pstrut" style="height:2.8991em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.8264em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:3.3264em;"><span style="top:-5.4864em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;">{</span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mclose delimcenter" style="top:0em;">}</span></span></span></span><span style="top:-3.9273em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">{</span></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight" style="margin-right:0.02778em;">θ</span></span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">θ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">}</span></span></span></span></span><span style="top:-2.3927em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">{</span></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8747em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight" style="margin-right:0.0037em;">α</span></span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">θ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">}</span></span></span></span></span><span style="top:-0.8336em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mord"><span class="mord">Γ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">{</span></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mord">∣</span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight" style="margin-right:0.02778em;">θ</span></span></span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">θ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">0</span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">}</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:2.8264em;"><span></span></span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p>围道示意图如下：</p><p><img alt="围道示意图 1" src="/img/in-post/math/LatexDrawing/1.png"></p><p>具体的 Latex 代码如下：</p><pre><code class="lang-latex">\begin{center}
+    \begin{tikzpicture}[&gt;={Stealth[length=0.3cm]},
         decoration={markings,
-        mark= at position .15 with {\arrow{>}},
-        mark= at position .3 with {\arrow{>}},
-        %mark= at position .42 with {\arrow{>}},
-        mark= at position .49 with {\arrow{>}},
-        mark= at position .63 with {\arrow{>}},
-        mark= at position 0.9 with {\arrow{>}},
+        mark= at position .1 with {\arrow{&lt;}},
+        mark= at position .45 with {\arrow{&lt;}},
+        mark= at position .83 with {\arrow{&lt;}},
+        }
+    ]
+        \def\angle{40}
+        \def\bigradius{5}
+        \def\littleradius{1}
+        \filldraw[postaction = {decorate}, thick ,fill=gray!40]
+            (\angle:\littleradius) node[right]{&lt;span data-mx-katex="%5Cepsilon"&gt;&lt;/span&gt;}
+            -- (\angle:\bigradius) node[right]{&lt;span data-mx-katex="R"&gt;&lt;/span&gt;}
+            arc(\angle:0:\bigradius) node[below]{&lt;span data-mx-katex="R"&gt;&lt;/span&gt;}
+            -- (\littleradius,0) node[below]{&lt;span data-mx-katex="%5Cepsilon"&gt;&lt;/span&gt;}
+            arc (0:\angle:\littleradius) -- cycle;
+
+        \draw[dashed,thick] (0,0) node[xshift=15pt, yshift=6pt]{&lt;span data-mx-katex="%5Ctheta"&gt;&lt;/span&gt;} -- (\angle:\littleradius);
+        \node at(3,-0.3){&lt;span data-mx-katex="%5CGamma_1"&gt;&lt;/span&gt;};
+        \node at(5,2){&lt;span data-mx-katex="%5CGamma_2"&gt;&lt;/span&gt;};
+        \node at(2.5,2.5){&lt;span data-mx-katex="%5CGamma_3"&gt;&lt;/span&gt;};
+        \node at(1.5,0.5){&lt;span data-mx-katex="%5CGamma_4"&gt;&lt;/span&gt;};
+        \draw[-Latex] (-0.1*\bigradius,0) -- (1.2*\bigradius,0) node[below]{&lt;span data-mx-katex="x"&gt;&lt;/span&gt;} ;
+        \draw[-Latex] (0,-0.1*\bigradius) -- (0,4) node[right]{&lt;span data-mx-katex="iy"&gt;&lt;/span&gt;};
+    \end{tikzpicture}
+\end{center}
+</code></pre>
+<h3 id="2__example-2" class="group flex items-center" data-markdown-heading><span>Example 2</span></h3><p>在计算高斯积分时，我们可以考虑一种不同于课本方式的围道计算，如下图所示：</p><p><img alt="围道示意图 2" src="/img/in-post/math/LatexDrawing/2.png"></p><p>具体的 Latex 代码如下：</p><pre><code class="lang-latex">\begin{center}
+    \begin{tikzpicture}
+        \def\gap{0.2}
+        \def\bigradius{3}
+        \def\littleradius{0.5}
+        % Axes
+
+        \draw[-&gt;](-1,-3) -- (5,3) -- (3,3) -- (-3,-3) -- (-1,-3) --cycle;
+        \fill[gray!40](-1,-3) -- (5,3) -- (3,3) -- (-3,-3) -- (-1,-3) --cycle;
+
+
+        \draw [thick,-&gt;] (-4, 0) -- (6,0);
+        \draw [thick,-&gt;] (0, -4) -- (0,4);
+
+        \node at (0.5,4){&lt;span data-mx-katex="iy"&gt;&lt;/span&gt;};
+        \node at (6.2,0.3){&lt;span data-mx-katex="x"&gt;&lt;/span&gt;};
+        \node at (1.3,-1.3){&lt;span data-mx-katex="%5CGamma_1"&gt;&lt;/span&gt;};
+        \node at (4,3.3){&lt;span data-mx-katex="%5CGamma_2"&gt;&lt;/span&gt;};
+        \node at (1.1,1.6){&lt;span data-mx-katex="%5CGamma_3"&gt;&lt;/span&gt;};
+        \node at (-2,-3.3){&lt;span data-mx-katex="%5CGamma_4"&gt;&lt;/span&gt;};
+        \draw(1,0) node[shape=circle,draw,inner sep=1pt]{};
+        \node at (1.2,0.3){&lt;span data-mx-katex="%5Cfrac%7B1%7D%7B2%7D"&gt;&lt;/span&gt;};
+        \draw(3,0) node[shape=circle,draw,inner sep=1pt]{};
+        \node at (3.2,-0.3){&lt;span data-mx-katex="R"&gt;&lt;/span&gt;};
+        \draw(5,0) node[shape=circle,draw,inner sep=1pt]{};
+        \node at (5.2,-0.3){&lt;span data-mx-katex="R%2B1"&gt;&lt;/span&gt;};
+        \draw(0,3) node[shape=circle,draw,inner sep=1pt]{};
+        \node at (0.3,3.3){&lt;span data-mx-katex="iR"&gt;&lt;/span&gt;};
+        \draw[dashed, thick] (0,3)--(3,3)--(3,0);
+        \draw[dashed, thick] (5,0)--(5,3);
+        %\draw[fill=gray,domain=-3:3]plot({\x-2},\x);
+
+    \end{tikzpicture}
+\end{center}
+</code></pre>
+<h3 id="3__example-3" class="group flex items-center" data-markdown-heading><span>Example 3</span></h3><p>在计算高斯积分时，我们发现可以对高斯积分进行推广，进而得到<span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mi>a</mi><msqrt><mi>π</mi></msqrt></mrow></msup></mrow><annotation encoding="application/x-tex">e^{-a\sqrt{\pi}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9271em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9271em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mathnormal mtight">a</span><span class="mord sqrt mtight"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8059em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mtight" style="padding-left:0.833em;"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">π</span></span></span><span style="top:-2.7659em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail mtight" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2341em;"><span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span> 的拉普拉斯逆变换，在计算中，我们需要考虑如下图所示的积分围道：</p><p><img alt="围道示意图 3" src="/img/in-post/math/LatexDrawing/3.png"></p><p>具体的 Latex 代码如下：</p><pre><code class="lang-latex">\begin{center}
+    \begin{tikzpicture}[&gt;={Stealth[length=0.3cm]},
+        decoration={markings,
+        mark= at position .15 with {\arrow{&gt;}},
+        mark= at position .3 with {\arrow{&gt;}},
+        %mark= at position .42 with {\arrow{&gt;}},
+        mark= at position .49 with {\arrow{&gt;}},
+        mark= at position .63 with {\arrow{&gt;}},
+        mark= at position 0.9 with {\arrow{&gt;}},
         }]
         \def\radius{3.4}
         \def\bigradius{3.4}
@@ -140,79 +109,67 @@ $$
         let
             \n0 = {cos(\angle)},
         in
-            (\radius*\n0,-\radius*1.2) node[right]{$c - i\infty$}-- (\radius*\n0,\radius*1.2)node[right]{$c+i\infty$};
+            (\radius*\n0,-\radius*1.2) node[right]{&lt;span data-mx-katex="c%20-%20i%5Cinfty"&gt;&lt;/span&gt;}-- (\radius*\n0,\radius*1.2)node[right]{&lt;span data-mx-katex="c%2Bi%5Cinfty"&gt;&lt;/span&gt;};
     % contour
     \filldraw[postaction = {decorate}, thick ,fill=gray!40]
     let
     \n1 = {asin(\gap/2/\bigradius)},
     \n2 = {asin(\gap/2/\littleradius)}
     in
-    (0.5*\bigradius,\bigradius)node[right]{$B$}--(0,\bigradius) arc(90:180-\n1:\bigradius) --(-\n2:-\littleradius) arc (-\n2:-(360-\n2):-\littleradius) --(\n1:-\bigradius) arc(180+\n1:270:\bigradius)--(0.5*\bigradius,-\bigradius)node[right]{$A$}--(0.5*\bigradius,\bigradius);
+    (0.5*\bigradius,\bigradius)node[right]{&lt;span data-mx-katex="B"&gt;&lt;/span&gt;}--(0,\bigradius) arc(90:180-\n1:\bigradius) --(-\n2:-\littleradius) arc (-\n2:-(360-\n2):-\littleradius) --(\n1:-\bigradius) arc(180+\n1:270:\bigradius)--(0.5*\bigradius,-\bigradius)node[right]{&lt;span data-mx-katex="A"&gt;&lt;/span&gt;}--(0.5*\bigradius,\bigradius);
 
-    \draw (0,0) -- (0.5*\bigradius,\bigradius) node[xshift=-20pt,yshift=-20pt]{$R$};
-    \draw (0,0) -- (2*\angle:\littleradius) node[xshift=0pt,yshift=-8pt]{$\delta$};
-    \node[xshift=-10pt,yshift=10pt] at (-\bigradius,0){$C_R$};
-    \node[xshift=-10pt,yshift=10pt] at (-\littleradius,0){$C_{\delta}$};
+    \draw (0,0) -- (0.5*\bigradius,\bigradius) node[xshift=-20pt,yshift=-20pt]{&lt;span data-mx-katex="R"&gt;&lt;/span&gt;};
+    \draw (0,0) -- (2*\angle:\littleradius) node[xshift=0pt,yshift=-8pt]{&lt;span data-mx-katex="%5Cdelta"&gt;&lt;/span&gt;};
+    \node[xshift=-10pt,yshift=10pt] at (-\bigradius,0){&lt;span data-mx-katex="C_R"&gt;&lt;/span&gt;};
+    \node[xshift=-10pt,yshift=10pt] at (-\littleradius,0){&lt;span data-mx-katex="C_%7B%5Cdelta%7D"&gt;&lt;/span&gt;};
 
-	\draw[->](1.5,3.6)--(0.2,3.6);
-	\node at (0.8,3.9){$L_1$};
-	\draw[->](0.2,-3.6)--(1.5,-3.6);
-	\node at (0.8,-3.9){$L_2$};
-	\node at(-2,2.1){$\Gamma_1$};
-	\node at(-2,-2.1){$\Gamma_2$};
-	\node at(-2,0.5){$\lambda_1$};
-	\node at(-2,-0.5){$\lambda_2$};
-	\node at(2,0.5){$L$};
+    \draw[-&gt;](1.5,3.6)--(0.2,3.6);
+    \node at (0.8,3.9){&lt;span data-mx-katex="L_1"&gt;&lt;/span&gt;};
+    \draw[-&gt;](0.2,-3.6)--(1.5,-3.6);
+    \node at (0.8,-3.9){&lt;span data-mx-katex="L_2"&gt;&lt;/span&gt;};
+    \node at(-2,2.1){&lt;span data-mx-katex="%5CGamma_1"&gt;&lt;/span&gt;};
+    \node at(-2,-2.1){&lt;span data-mx-katex="%5CGamma_2"&gt;&lt;/span&gt;};
+    \node at(-2,0.5){&lt;span data-mx-katex="%5Clambda_1"&gt;&lt;/span&gt;};
+    \node at(-2,-0.5){&lt;span data-mx-katex="%5Clambda_2"&gt;&lt;/span&gt;};
+    \node at(2,0.5){&lt;span data-mx-katex="L"&gt;&lt;/span&gt;};
     % pole
     %\fill (0,0)  circle (3pt) ;
     %\draw[-Latex] (0.6,-0.8) node[right]{pole} --(0.15,-0.15);
 
     % axis
-    \draw[-Latex] (-1.8*\radius,0) -- (1.3*\radius,0) node[below]{$x$} ;
-    \draw[-Latex] (0,-1.2*\radius) -- (0,1.2*\radius) node[right]{$iy$};
-	\end{tikzpicture}
+    \draw[-Latex] (-1.8*\radius,0) -- (1.3*\radius,0) node[below]{&lt;span data-mx-katex="x"&gt;&lt;/span&gt;} ;
+    \draw[-Latex] (0,-1.2*\radius) -- (0,1.2*\radius) node[right]{&lt;span data-mx-katex="iy"&gt;&lt;/span&gt;};
+    \end{tikzpicture}
 \end{center}
-```
-
-### Example 3
-在计算狄利克雷积分时，我们需要考虑一种围道计算，如下图所示：
-
-![围道示意图 4](/img/in-post/math/LatexDrawing/4.png)
-
-具体的 Latex 代码如下：
-
-```latex
-\begin{center}
-	  \begin{tikzpicture}[>={Stealth[length=0.3cm,bend]},
-				decoration={markings,
-				mark= at position .1 with {\arrow{>}},
-				mark= at position .32 with {\arrow{>}},
-				mark= at position .55 with {\arrow{>}},
-				% mark= at position 0.86 with {\arrow{>}},
-				}
-			]
-				\def\gap{0.3}
-				\def\bigradius{3}
-				\def\littleradius{0.5}
-			\filldraw[postaction = {decorate}, thick ,fill=gray!40]
-			let
-				\n1 = {asin(\gap/2/\bigradius)},
-				\n2 = {asin(\gap/2/\littleradius)}
-			in
-				(0+\n1:\bigradius) node[above right]{$R$}  arc (0+\n1:360-\n1:\bigradius) node[below left]{$C_{R}$} -- (0-\n2:\littleradius) arc (360-\n2:0+\n2:\littleradius) node[above right]{$\delta$} -- cycle;
-				\draw[thick,->] (300:\littleradius) arc (300:130:\littleradius) node[above]{$C_{\delta}$};
-			%\fill (-1.2,0)  circle (3pt) ;
-			%\draw[->] (-1.2,-1) node[right]{pole} --(-1.2,-0.15);  % <--
-			\draw[-Latex] (-1.5*\bigradius,0) -- (1.5*\bigradius,0) node[below]{$x$} ;
-			\draw[-Latex] (0,-1.2*\bigradius) -- (0,1.2*\bigradius) node[right]{$iy$};
-	  \end{tikzpicture}
+</code></pre>
+<h3 id="4__example-3" class="group flex items-center" data-markdown-heading><span>Example 3</span></h3><p>在计算狄利克雷积分时，我们需要考虑一种围道计算，如下图所示：</p><p><img alt="围道示意图 4" src="/img/in-post/math/LatexDrawing/4.png"></p><p>具体的 Latex 代码如下：</p><pre><code class="lang-latex">\begin{center}
+      \begin{tikzpicture}[&gt;={Stealth[length=0.3cm,bend]},
+                decoration={markings,
+                mark= at position .1 with {\arrow{&gt;}},
+                mark= at position .32 with {\arrow{&gt;}},
+                mark= at position .55 with {\arrow{&gt;}},
+                % mark= at position 0.86 with {\arrow{&gt;}},
+                }
+            ]
+                \def\gap{0.3}
+                \def\bigradius{3}
+                \def\littleradius{0.5}
+            \filldraw[postaction = {decorate}, thick ,fill=gray!40]
+            let
+                \n1 = {asin(\gap/2/\bigradius)},
+                \n2 = {asin(\gap/2/\littleradius)}
+            in
+                (0+\n1:\bigradius) node[above right]{&lt;span data-mx-katex="R"&gt;&lt;/span&gt;}  arc (0+\n1:360-\n1:\bigradius) node[below left]{&lt;span data-mx-katex="C_%7BR%7D"&gt;&lt;/span&gt;} -- (0-\n2:\littleradius) arc (360-\n2:0+\n2:\littleradius) node[above right]{&lt;span data-mx-katex="%5Cdelta"&gt;&lt;/span&gt;} -- cycle;
+                \draw[thick,-&gt;] (300:\littleradius) arc (300:130:\littleradius) node[above]{&lt;span data-mx-katex="C_%7B%5Cdelta%7D"&gt;&lt;/span&gt;};
+            %\fill (-1.2,0)  circle (3pt) ;
+            %\draw[-&gt;] (-1.2,-1) node[right]{pole} --(-1.2,-0.15);  % &lt;--
+            \draw[-Latex] (-1.5*\bigradius,0) -- (1.5*\bigradius,0) node[below]{&lt;span data-mx-katex="x"&gt;&lt;/span&gt;} ;
+            \draw[-Latex] (0,-1.2*\bigradius) -- (0,1.2*\bigradius) node[right]{&lt;span data-mx-katex="iy"&gt;&lt;/span&gt;};
+      \end{tikzpicture}
 \end{center}
-```
-
-## Remark
-If you have any questions or need further assistance, feel free to ask! Here is my email: [nkusherr1 at gmail.com](mailto:nkusherr1@gmail.com)0:{"buildId":"CKgoJsAijh9cdpKvZUpYx","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"reading-sheet","children":[["$","nav",null,{"className":"reading-toc","aria-label":"Contents","children":[["$","p",null,{"className":"reading-toc__kicker","children":"目录"}],["$","ol",null,{"className":"reading-toc__list","children":[["$","li","0__introduction-0",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#0__introduction","children":["$","span",null,{"className":"reading-toc__label","children":"Introduction"}]}]}],["$","li","1__example-1-1",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#1__example-1","children":["$","span",null,{"className":"reading-toc__label","children":"Example 1"}]}]}],["$","li","2__example-2-2",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#2__example-2","children":["$","span",null,{"className":"reading-toc__label","children":"Example 2"}]}]}],["$","li","3__example-3-3",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#3__example-3","children":["$","span",null,{"className":"reading-toc__label","children":"Example 3"}]}]}],["$","li","4__example-3-4",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#4__example-3","children":["$","span",null,{"className":"reading-toc__label","children":"Example 3"}]}]}],["$","li","5__remark-5",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#5__remark","children":["$","span",null,{"className":"reading-toc__label","children":"Remark"}]}]}]]}]]}],["$","div",null,{"className":"reading-sheet__main","data-pagefind-body":true,"children":[["$","header",null,{"className":"reading-cover","children":[["$","p",null,{"className":"reading-cover__kicker","data-pagefind-ignore":true,"children":"Code"}],["$","h1",null,{"className":"reading-cover__title","children":"LaTeX Drawing — Geometric Figures in TikZ"}],["$","p",null,{"className":"reading-cover__meta","data-pagefind-ignore":true,"children":[["$","span","2024.12.21",{"children":"2024.12.21"}],["$","span","LaTeX",{"children":"LaTeX"}]]}]]}],["$","details",null,{"className":"reading-toc-mobile","data-pagefind-ignore":true,"children":[["$","summary",null,{"children":["目录",["$","span",null,{"className":"reading-toc-mobile__count","children":[6," 节"]}]]}],["$","ol",null,{"children":[["$","li","0__introduction-0",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#0__introduction","children":"Introduction"}]}],["$","li","1__example-1-1",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#1__example-1","children":"Example 1"}]}],["$","li","2__example-2-2",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#2__example-2","children":"Example 2"}]}],["$","li","3__example-3-3",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#3__example-3","children":"Example 3"}]}],["$","li","4__example-3-4",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#4__example-3","children":"Example 3"}]}],["$","li","5__remark-5",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#5__remark","children":"Remark"}]}]]}]]}],["$","article",null,{"className":"prose article-prose","children":["$","$L2",null,{"allowsScript":true,"value":"$3","className":"min-w-0 overflow-hidden"}]}]]}]]}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/90c7fe74d75f9368.css","precedence":"next"}]
-5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5b0af14c2fdbd7f4.css","precedence":"next"}]
-6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}]
-7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
-a:null
+</code></pre>
+<h2 id="5__remark" class="group flex items-center" data-markdown-heading><span>Remark</span></h2><p>If you have any questions or need further assistance, feel free to ask! Here is my email: <a class="shiro-link--underline" href="mailto:nkusherr1@gmail.com" target="_blank" rel="noreferrer">nkusherr1 at gmail.com</a></p>0:{"buildId":"EUlZ8yYVzEvqRjSXjb5Vl","rsc":["$","$1","c",{"children":[[["$","div",null,{"className":"reading-sheet","children":[["$","nav",null,{"className":"reading-toc","aria-label":"Contents","children":[["$","p",null,{"className":"reading-toc__kicker","children":"目录"}],["$","ol",null,{"className":"reading-toc__list","children":[["$","li","0__introduction-0",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#0__introduction","children":["$","span",null,{"className":"reading-toc__label","children":"Introduction"}]}]}],["$","li","1__example-1-1",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#1__example-1","children":["$","span",null,{"className":"reading-toc__label","children":"Example 1"}]}]}],["$","li","2__example-2-2",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#2__example-2","children":["$","span",null,{"className":"reading-toc__label","children":"Example 2"}]}]}],["$","li","3__example-3-3",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#3__example-3","children":["$","span",null,{"className":"reading-toc__label","children":"Example 3"}]}]}],["$","li","4__example-3-4",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#4__example-3","children":["$","span",null,{"className":"reading-toc__label","children":"Example 3"}]}]}],["$","li","5__remark-5",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#5__remark","children":["$","span",null,{"className":"reading-toc__label","children":"Remark"}]}]}]]}]]}],["$","div",null,{"className":"reading-sheet__main","data-pagefind-body":true,"children":[["$","header",null,{"className":"reading-cover","children":[["$","p",null,{"className":"reading-cover__kicker","data-pagefind-ignore":true,"children":"Code"}],["$","h1",null,{"className":"reading-cover__title","children":"LaTeX Drawing — Geometric Figures in TikZ"}],null,["$","p",null,{"className":"reading-cover__meta","data-pagefind-ignore":true,"children":[["$","span","2024.12.21",{"children":"2024.12.21"}],["$","span","LaTeX",{"children":"LaTeX"}]]}]]}],["$","details",null,{"className":"reading-toc-mobile","data-pagefind-ignore":true,"children":[["$","summary",null,{"children":["目录",["$","span",null,{"className":"reading-toc-mobile__count","children":[6," 节"]}]]}],["$","ol",null,{"children":[["$","li","0__introduction-0",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#0__introduction","children":"Introduction"}]}],["$","li","1__example-1-1",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#1__example-1","children":"Example 1"}]}],["$","li","2__example-2-2",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#2__example-2","children":"Example 2"}]}],["$","li","3__example-3-3",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#3__example-3","children":"Example 3"}]}],["$","li","4__example-3-4",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#4__example-3","children":"Example 3"}]}],["$","li","5__remark-5",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#5__remark","children":"Remark"}]}]]}]]}],["$","article",null,{"className":"prose article-prose","children":["$","div",null,{"id":"main-content-render","className":"min-w-0 overflow-hidden","dangerouslySetInnerHTML":{"__html":"$2"}}]}]]}]]}],"$L3"],["$L4"],"$L5"]}],"loading":null,"isPartial":false}
+3:["$","$L6",null,{}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/879c4fe73b6fcdc7.css","precedence":"next"}]
+5:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null

@@ -1,34 +1,19 @@
 1:"$Sreact.fragment"
-2:I[28856,["1433","static/chunks/5da11c83-22ed8340ae03271b.js","4266","static/chunks/cb69f5e5-38b1876d0364eabd.js","6618","static/chunks/962d60d4-2f97a7306ab44fe1.js","3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","9823","static/chunks/9823-752ded14ff1fc8ed.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","7515","static/chunks/7515-6533e3f4c74944ed.js","6480","static/chunks/6480-b6c8f5836b943902.js","3506","static/chunks/3506-639c9b819e6097ea.js","9359","static/chunks/9359-757c0d4b7d9389cf.js","943","static/chunks/943-e94be4a59502ba15.js","54","static/chunks/54-8b1b2030ec661343.js","3442","static/chunks/3442-b02f67c52bc21b33.js","7404","static/chunks/7404-9397f040ad174577.js","6407","static/chunks/6407-8c126658ecad0efb.js","6604","static/chunks/6604-9b94c643bc752c16.js","5453","static/chunks/5453-1c0b57ba019ddab7.js","8773","static/chunks/8773-934b5bf44c7f6a8a.js","9352","static/chunks/9352-8bd04c7a92b8c94f.js","7846","static/chunks/7846-4eba44fa221868b4.js","1934","static/chunks/1934-0a3e5074c8db7aa0.js","8952","static/chunks/8952-71d8c125e0a37b27.js","4707","static/chunks/4707-ba9efab7d929acb0.js","6954","static/chunks/6954-7f08e3e495b0916f.js","5866","static/chunks/5866-ce362df8b3a7d3f8.js","4374","static/chunks/app/%5Blocale%5D/posts/(post-detail)/%5Bcategory%5D/%5Bslug%5D/page-be4467780d9cf281.js"],"MainMarkdown",1]
-8:I[87071,[],"OutletBoundary"]
-9:"$Sreact.suspense"
-:HL["/_next/static/css/90c7fe74d75f9368.css","style"]
-:HL["/_next/static/css/5b0af14c2fdbd7f4.css","style"]
-:HL["/_next/static/css/e990d6bfce8f7934.css","style"]
-3:T1c76,## Introduction
-<!-- 本学期我也选了C程序语言设计，这门课一共有五次提交作业，其中前三次的作业过于简单，最后两次作业还是有点意思的. -->
-This semester I also chose the course "C Programming Language Design". This course requires five submissions of homework. The first three assignments were quite simple, but the last two were a bit more interesting.
-
-### Homework 4
-> 1. 了解csv格式文件。
-> 2. 通过excel软件，创建两个表格，内容是M\*N, N\*Q 浮点数矩阵，数值随意。保存为a.xlsx,b.xlsx文件。其中 M，N，Q是自然数，均不小于4。
-> 3. 将上述excel文件另存为 a.csv,b.csv文件.
-> 4. 编写程序，通过命令行方式，读取这两个csv数据文件，并实现矩阵乘法，将原矩阵数据和矩阵乘法结果数据输出到屏幕。
-> 5. 程序中矩阵维数，不得是定值，需通过读取csv文件获得。
-> 6. 源程序打包zip，运行结果截图。
-
-我的C语言程序(用 Dev C++ 写的)：
-
-```c
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
+6:I[89221,["3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","4769","static/chunks/4769-249bb22c4440c9d4.js","6404","static/chunks/6404-8e35ff1700129c9f.js","4374","static/chunks/app/%5Blocale%5D/posts/(post-detail)/%5Bcategory%5D/%5Bslug%5D/page-a389d99a228f1eb7.js"],"BackToTopFAB"]
+7:I[87071,[],"OutletBoundary"]
+8:"$Sreact.suspense"
+:HL["/_next/static/css/879c4fe73b6fcdc7.css","style"]
+2:T205a,<h2 id="0__introduction" class="group flex items-center" data-markdown-heading><span>Introduction</span></h2>
+<p>This semester I also chose the course "C Programming Language Design". This course requires five submissions of homework. The first three assignments were quite simple, but the last two were a bit more interesting.</p><h3 id="1__homework-4" class="group flex items-center" data-markdown-heading><span>Homework 4</span></h3><blockquote>1.<p> 了解csv格式文件。</p><ol start="2"><li>通过excel软件，创建两个表格，内容是M*N, N*Q 浮点数矩阵，数值随意。保存为a.xlsx,b.xlsx文件。其中 M，N，Q是自然数，均不小于4。</li><li>将上述excel文件另存为 a.csv,b.csv文件.</li><li>编写程序，通过命令行方式，读取这两个csv数据文件，并实现矩阵乘法，将原矩阵数据和矩阵乘法结果数据输出到屏幕。</li><li>程序中矩阵维数，不得是定值，需通过读取csv文件获得。</li><li>源程序打包zip，运行结果截图。</li></ol></blockquote>
+<p>我的C语言程序(用 Dev C++ 写的)：</p><pre><code class="lang-c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
 
 double** readcsv(const char* filename, int* rows, int* cols)
 {
     FILE* file = fopen(filename, "r");
     if (file == NULL)
-	{
+    {
         perror("Error opening file");
         return NULL;
     }
@@ -38,12 +23,12 @@ double** readcsv(const char* filename, int* rows, int* cols)
     int col = 0;
 
     while (fgets(line, sizeof(line), file))
-	{
+    {
         row++;
         col = 0;
         char* token = strtok(line, ",");
         while (token!= NULL)
-		{
+        {
             col++;
             token = strtok(NULL, ",");
         }
@@ -52,18 +37,18 @@ double** readcsv(const char* filename, int* rows, int* cols)
     fseek(file, 0, SEEK_SET);
 
     double** matrix = (double**)malloc(row * sizeof(double*));
-    for (int i = 0; i < row; i++)
-	{
+    for (int i = 0; i &lt; row; i++)
+    {
         matrix[i] = (double*)malloc(col * sizeof(double));
     }
 
     row = 0;
     while (fgets(line, sizeof(line), file))
-	{
+    {
         col = 0;
         char* token = strtok(line, ",");
         while (token!= NULL)
-		{
+        {
             matrix[row][col] = atof(token);
             col++;
             token = strtok(NULL, ",");
@@ -80,20 +65,20 @@ double** readcsv(const char* filename, int* rows, int* cols)
 
 double** plusMat(double** matrix1, int rows1, int cols1, double** matrix2, int rows2, int cols2) {
     if (cols1!= rows2)
-	{
+    {
         printf("Error: Incompatible matrix dimensions for multiplication.\n");
         return NULL;
     }
 
     double** result = (double**)malloc(rows1 * sizeof(double*));
-    for (int i = 0; i < rows1; i++)
-	{
+    for (int i = 0; i &lt; rows1; i++)
+    {
         result[i] = (double*)malloc(cols2 * sizeof(double));
-        for (int j = 0; j < cols2; j++)
-		{
+        for (int j = 0; j &lt; cols2; j++)
+        {
             result[i][j] = 0;
-            for (int k = 0; k < cols1; k++)
-			{
+            for (int k = 0; k &lt; cols1; k++)
+            {
                 result[i][j] += matrix1[i][k] * matrix2[k][j];
             }
         }
@@ -104,8 +89,8 @@ double** plusMat(double** matrix1, int rows1, int cols1, double** matrix2, int r
 
 void freeMat(double** matrix, int rows)
 {
-    for (int i = 0; i < rows; i++)
-	{
+    for (int i = 0; i &lt; rows; i++)
+    {
         free(matrix[i]);
     }
     free(matrix);
@@ -113,10 +98,10 @@ void freeMat(double** matrix, int rows)
 
 void printMat(double** matrix, int rows, int cols)
 {
-    for (int i = 0; i < rows; i++)
-	{
-        for (int j = 0; j < cols; j++)
-		{
+    for (int i = 0; i &lt; rows; i++)
+    {
+        for (int j = 0; j &lt; cols; j++)
+        {
             printf("%.10f ", matrix[i][j]);
         }
         printf("\n");
@@ -127,24 +112,24 @@ int main(int argc, char* argv[])
 {
     int rows1, cols1;
     //char *filename1="A.csv";
-    double** matrix1 = readcsv("a.csv", &rows1, &cols1);
+    double** matrix1 = readcsv("a.csv", &amp;rows1, &amp;cols1);
     if (matrix1 == NULL)
-	{
+    {
         return 1;
     }
 
     int rows2, cols2;
     //char *filename2="B.csv";
-    double** matrix2 = readcsv("b.csv", &rows2, &cols2);
+    double** matrix2 = readcsv("b.csv", &amp;rows2, &amp;cols2);
     if (matrix2 == NULL)
-	{
+    {
         freeMat(matrix1, rows1);
         return 1;
     }
 
     double** result = plusMat(matrix1, rows1, cols1, matrix2, rows2, cols2);
     if (result == NULL)
-	{
+    {
         freeMat(matrix1, rows1);
         freeMat(matrix2, rows2);
         return 1;
@@ -165,58 +150,39 @@ int main(int argc, char* argv[])
 
     return 0;
 }
-```
-
-### Homework 5
->1. 了解json文件格式
->2. 使用C编写程序解析test.json
->3. 打印输出json内容（按照字段输出）
->4. 可使用各类开源库cJSON，Morn，Melon等，不限制
-
-任务中的 [test.json](/files/Code/C/Example/test.json)
-
-我采用的是 **cJSON** 库来读取 **json** 文件。
-
-其中 **cJSON** 库的下载来自 **Github** 中的资源，在进行编写我们的程序之前(我是用 VisualStudio 来编写的)，需要将下载的 **cJSON** 库中的 **cJSON.c** 和 **cJSON.h** 添加到我们建立的项目中的源代码里，同时在编写程序过程中我也遇到了 **cJSON** 库无法调用的情形，这需要更改该项目的“包含目录”(在 Visual Studio 中更改)。
-
-首先用 **fopen** 函数打开文件 **test.json** ，读取文件内容到一个字符串 **file** 中，然后使用 **cJSON_Parse** 函数解析这个字符串得到一个 **cJSON** 对象。接着，程序调用 **print_json** 函数来打印这个 **cJSON** 对象的内容。 **print_json** 函数递归地遍历cJSON对象的所有子节点，并打印它们的类型和值。最后，程序释放 **cJSON** 对象所占用的内存并退出。
-
-值得注意的是，如果只是按照上述程序读入最终输出的 **json** 文件中的内容中的英文和数字均输出正常，但是 **json** 文件中的中文内容输出结果为乱码。我一直不知道原因在哪，最终的解决做法是将 json 文件中的文件编码在 Visual Studio 中改成 **UTF-8(带签名)** 这样的格式才行，感觉可能是由于编码格式不同所导致的最终中文显示的错乱。
-
-我的C语言程序(用 Visual Studio 写的)：
-
-```c
-#include <iostream>
+</code></pre>
+<h3 id="2__homework-5" class="group flex items-center" data-markdown-heading><span>Homework 5</span></h3><blockquote>1.<p> 了解json文件格式</p><ol start="2"><li>使用C编写程序解析test.json</li><li>打印输出json内容（按照字段输出）</li><li>可使用各类开源库cJSON，Morn，Melon等，不限制</li></ol></blockquote>
+<p>任务中的 <a class="shiro-link--underline" href="/files/Code/C/Example/test.json" target="_blank" rel="noreferrer">test.json</a></p><p>我采用的是 <strong>cJSON</strong> 库来读取 <strong>json</strong> 文件。</p><p>其中 <strong>cJSON</strong> 库的下载来自 <strong>Github</strong> 中的资源，在进行编写我们的程序之前(我是用 VisualStudio 来编写的)，需要将下载的 <strong>cJSON</strong> 库中的 <strong>cJSON.c</strong> 和 <strong>cJSON.h</strong> 添加到我们建立的项目中的源代码里，同时在编写程序过程中我也遇到了 <strong>cJSON</strong> 库无法调用的情形，这需要更改该项目的“包含目录”(在 Visual Studio 中更改)。</p><p>首先用 <strong>fopen</strong> 函数打开文件 <strong>test.json</strong> ，读取文件内容到一个字符串 <strong>file</strong> 中，然后使用 <strong>cJSON_Parse</strong> 函数解析这个字符串得到一个 <strong>cJSON</strong> 对象。接着，程序调用 <strong>print_json</strong> 函数来打印这个 <strong>cJSON</strong> 对象的内容。 <strong>print_json</strong> 函数递归地遍历cJSON对象的所有子节点，并打印它们的类型和值。最后，程序释放 <strong>cJSON</strong> 对象所占用的内存并退出。</p><p>值得注意的是，如果只是按照上述程序读入最终输出的 <strong>json</strong> 文件中的内容中的英文和数字均输出正常，但是 <strong>json</strong> 文件中的中文内容输出结果为乱码。我一直不知道原因在哪，最终的解决做法是将 json 文件中的文件编码在 Visual Studio 中改成 <strong>UTF-8(带签名)</strong> 这样的格式才行，感觉可能是由于编码格式不同所导致的最终中文显示的错乱。</p><p>我的C语言程序(用 Visual Studio 写的)：</p><pre><code class="lang-c">#include &lt;iostream&gt;
 
 extern "C" {
-#include <string.h>
-#include <stdio.h>
+#include &lt;string.h&gt;
+#include &lt;stdio.h&gt;
 #include "cJSON.h"
 }
 
 void print_json(cJSON* json) {
     if (json == NULL) return;
 
-    if (json->type == cJSON_Object) {
-        cJSON* child = json->child;
+    if (json-&gt;type == cJSON_Object) {
+        cJSON* child = json-&gt;child;
         while (child) {
-            printf("%s: ", child->string);
+            printf("%s: ", child-&gt;string);
             print_json(child);
-            child = child->next;
+            child = child-&gt;next;
         }
     }
-    else if (json->type == cJSON_Array) {
+    else if (json-&gt;type == cJSON_Array) {
         int i;
-        for (i = 0; i < cJSON_GetArraySize(json); i++) {
+        for (i = 0; i &lt; cJSON_GetArraySize(json); i++) {
             printf("[%d]: ", i);
             print_json(cJSON_GetArrayItem(json, i));
         }
     }
-    else if (json->type == cJSON_String) {
-        printf("%s", json->valuestring);
+    else if (json-&gt;type == cJSON_String) {
+        printf("%s", json-&gt;valuestring);
     }
-    else if (json->type == cJSON_Number) {
-        printf("%d", json->valueint);
+    else if (json-&gt;type == cJSON_Number) {
+        printf("%d", json-&gt;valueint);
     }
     else {
         printf("Unknown type");
@@ -254,11 +220,8 @@ int main() {
     cJSON_Delete(json);
     return 0;
 }
-```
-## Remark
-If you have any questions or need further assistance, feel free to ask! Here is my email: [nkusherr1 at gmail.com](mailto:nkusherr1@gmail.com)0:{"buildId":"CKgoJsAijh9cdpKvZUpYx","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"reading-sheet","children":[["$","nav",null,{"className":"reading-toc","aria-label":"Contents","children":[["$","p",null,{"className":"reading-toc__kicker","children":"目录"}],["$","ol",null,{"className":"reading-toc__list","children":[["$","li","0__introduction-0",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#0__introduction","children":["$","span",null,{"className":"reading-toc__label","children":"Introduction"}]}]}],["$","li","1__homework-4-1",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#1__homework-4","children":["$","span",null,{"className":"reading-toc__label","children":"Homework 4"}]}]}],["$","li","2__homework-5-2",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#2__homework-5","children":["$","span",null,{"className":"reading-toc__label","children":"Homework 5"}]}]}],["$","li","3__remark-3",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#3__remark","children":["$","span",null,{"className":"reading-toc__label","children":"Remark"}]}]}]]}]]}],["$","div",null,{"className":"reading-sheet__main","data-pagefind-body":true,"children":[["$","header",null,{"className":"reading-cover","children":[["$","p",null,{"className":"reading-cover__kicker","data-pagefind-ignore":true,"children":"Code"}],["$","h1",null,{"className":"reading-cover__title","children":"2024 Fall C-Programming Homework"}],["$","p",null,{"className":"reading-cover__meta","data-pagefind-ignore":true,"children":[["$","span","2024.12.31",{"children":"2024.12.31"}],["$","span","C",{"children":"C"}]]}]]}],["$","details",null,{"className":"reading-toc-mobile","data-pagefind-ignore":true,"children":[["$","summary",null,{"children":["目录",["$","span",null,{"className":"reading-toc-mobile__count","children":[4," 节"]}]]}],["$","ol",null,{"children":[["$","li","0__introduction-0",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#0__introduction","children":"Introduction"}]}],["$","li","1__homework-4-1",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#1__homework-4","children":"Homework 4"}]}],["$","li","2__homework-5-2",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#2__homework-5","children":"Homework 5"}]}],["$","li","3__remark-3",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#3__remark","children":"Remark"}]}]]}]]}],["$","article",null,{"className":"prose article-prose","children":["$","$L2",null,{"allowsScript":true,"value":"$3","className":"min-w-0 overflow-hidden"}]}]]}]]}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/90c7fe74d75f9368.css","precedence":"next"}]
-5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/5b0af14c2fdbd7f4.css","precedence":"next"}]
-6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}]
-7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
-a:null
+</code></pre><h2 id="3__remark" class="group flex items-center" data-markdown-heading><span>Remark</span></h2><p>If you have any questions or need further assistance, feel free to ask! Here is my email: <a class="shiro-link--underline" href="mailto:nkusherr1@gmail.com" target="_blank" rel="noreferrer">nkusherr1 at gmail.com</a></p>0:{"buildId":"EUlZ8yYVzEvqRjSXjb5Vl","rsc":["$","$1","c",{"children":[[["$","div",null,{"className":"reading-sheet","children":[["$","nav",null,{"className":"reading-toc","aria-label":"Contents","children":[["$","p",null,{"className":"reading-toc__kicker","children":"目录"}],["$","ol",null,{"className":"reading-toc__list","children":[["$","li","0__introduction-0",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#0__introduction","children":["$","span",null,{"className":"reading-toc__label","children":"Introduction"}]}]}],["$","li","1__homework-4-1",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#1__homework-4","children":["$","span",null,{"className":"reading-toc__label","children":"Homework 4"}]}]}],["$","li","2__homework-5-2",{"className":"reading-toc__item reading-toc__item--h3","children":["$","a",null,{"href":"#2__homework-5","children":["$","span",null,{"className":"reading-toc__label","children":"Homework 5"}]}]}],["$","li","3__remark-3",{"className":"reading-toc__item reading-toc__item--h2","children":["$","a",null,{"href":"#3__remark","children":["$","span",null,{"className":"reading-toc__label","children":"Remark"}]}]}]]}]]}],["$","div",null,{"className":"reading-sheet__main","data-pagefind-body":true,"children":[["$","header",null,{"className":"reading-cover","children":[["$","p",null,{"className":"reading-cover__kicker","data-pagefind-ignore":true,"children":"Code"}],["$","h1",null,{"className":"reading-cover__title","children":"2024 Fall C-Programming Homework"}],null,["$","p",null,{"className":"reading-cover__meta","data-pagefind-ignore":true,"children":[["$","span","2024.12.31",{"children":"2024.12.31"}],["$","span","C",{"children":"C"}]]}]]}],["$","details",null,{"className":"reading-toc-mobile","data-pagefind-ignore":true,"children":[["$","summary",null,{"children":["目录",["$","span",null,{"className":"reading-toc-mobile__count","children":[4," 节"]}]]}],["$","ol",null,{"children":[["$","li","0__introduction-0",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#0__introduction","children":"Introduction"}]}],["$","li","1__homework-4-1",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#1__homework-4","children":"Homework 4"}]}],["$","li","2__homework-5-2",{"className":"reading-toc-mobile__item--h3","children":["$","a",null,{"href":"#2__homework-5","children":"Homework 5"}]}],["$","li","3__remark-3",{"className":"reading-toc-mobile__item--h2","children":["$","a",null,{"href":"#3__remark","children":"Remark"}]}]]}]]}],["$","article",null,{"className":"prose article-prose","children":["$","div",null,{"id":"main-content-render","className":"min-w-0 overflow-hidden","dangerouslySetInnerHTML":{"__html":"$2"}}]}]]}]]}],"$L3"],["$L4"],"$L5"]}],"loading":null,"isPartial":false}
+3:["$","$L6",null,{}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/879c4fe73b6fcdc7.css","precedence":"next"}]
+5:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
+9:null
