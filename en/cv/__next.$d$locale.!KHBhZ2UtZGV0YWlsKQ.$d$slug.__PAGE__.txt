@@ -122,7 +122,7 @@
 
 ## 其他
 
-英语 CET-4、CET-6 均已通过。班长（2024 至今）；学院迎新志愿负责人；2025 年院级优秀团干部、优秀学生助管。笔记、文章和定理的连接见 [Atlas](/atlas/)。0:{"buildId":"kZiwZmyJVpD_nrQCEZ9tV","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kicker":"Curriculum","title":"CV","subtitle":"Sherr1","text":"$3"}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
+英语 CET-4、CET-6 均已通过。班长（2024 至今）；学院迎新志愿负责人；2025 年院级优秀团干部、优秀学生助管。笔记、文章和定理的连接见 [Atlas](/atlas/)。0:{"buildId":"xDM_o4dCbrm_gT_griXZx","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kicker":"Curriculum","title":"CV","subtitle":"Sherr1","text":"$3"}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
 4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ae36995c6d570017.css","precedence":"next"}]
 5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}]
 6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/879c4fe73b6fcdc7.css","precedence":"next"}]
