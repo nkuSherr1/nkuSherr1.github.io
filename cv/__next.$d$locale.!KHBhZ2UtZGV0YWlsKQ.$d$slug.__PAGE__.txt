@@ -124,7 +124,7 @@ Core courses at A: Discrete Optimization, Graph Theory, Modern Graph Theory, Fun
 
 ## Other
 
-CET-4 and CET-6. Class monitor since 2024. Lead volunteer for welcome week. In 2025, a school-level outstanding League cadre and student assistant. How the notes, articles, and theorems connect: [Atlas](/atlas/).0:{"buildId":"WZmYQK98MiQCzvEDD4m-I","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kicker":"Curriculum","title":"CV","subtitle":"Sherr1","text":"$3"}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
+CET-4 and CET-6. Class monitor since 2024. Lead volunteer for welcome week. In 2025, a school-level outstanding League cadre and student assistant. How the notes, articles, and theorems connect: [Atlas](/atlas/).0:{"buildId":"vztiCGIR36zzQpmoLesmx","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kicker":"Curriculum","title":"CV","subtitle":"Sherr1","text":"$3"}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
 4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ae36995c6d570017.css","precedence":"next"}]
 5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}]
 6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/879c4fe73b6fcdc7.css","precedence":"next"}]
