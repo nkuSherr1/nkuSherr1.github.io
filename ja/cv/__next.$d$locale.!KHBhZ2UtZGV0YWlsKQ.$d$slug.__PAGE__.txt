@@ -1,32 +1,57 @@
 1:"$Sreact.fragment"
-2:I[91764,["1433","static/chunks/5da11c83-22ed8340ae03271b.js","4266","static/chunks/cb69f5e5-38b1876d0364eabd.js","6618","static/chunks/962d60d4-2f97a7306ab44fe1.js","3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","9823","static/chunks/9823-752ded14ff1fc8ed.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","7515","static/chunks/7515-6533e3f4c74944ed.js","6480","static/chunks/6480-b6c8f5836b943902.js","3506","static/chunks/3506-639c9b819e6097ea.js","9359","static/chunks/9359-757c0d4b7d9389cf.js","943","static/chunks/943-e94be4a59502ba15.js","54","static/chunks/54-8b1b2030ec661343.js","3442","static/chunks/3442-b02f67c52bc21b33.js","7404","static/chunks/7404-9397f040ad174577.js","6407","static/chunks/6407-8c126658ecad0efb.js","6604","static/chunks/6604-a5aacf715d7c35f2.js","5453","static/chunks/5453-1ca2a3c9041340e6.js","1934","static/chunks/1934-0a3e5074c8db7aa0.js","7632","static/chunks/7632-517ed8a7e3cb4c62.js","240","static/chunks/240-9f1fd68e8226fff0.js","2628","static/chunks/app/%5Blocale%5D/(page-detail)/%5Bslug%5D/page-ac6c0e0b75577e4c.js"],"PageDetailContent",1]
-4:I[87071,[],"OutletBoundary"]
-5:"$Sreact.suspense"
+2:I[91764,["1433","static/chunks/5da11c83-22ed8340ae03271b.js","4266","static/chunks/cb69f5e5-38b1876d0364eabd.js","6618","static/chunks/962d60d4-2f97a7306ab44fe1.js","3374","static/chunks/3374-064cfbbe2608b69a.js","2115","static/chunks/2115-72ad8ab6a0a482e5.js","3371","static/chunks/3371-4aa89e9112feba6f.js","915","static/chunks/915-f2d3aa6318478d87.js","8476","static/chunks/8476-5b9555f1f11850f5.js","6649","static/chunks/6649-4aa84bb85dfcea04.js","2250","static/chunks/2250-55633d86d5c24bd9.js","9823","static/chunks/9823-752ded14ff1fc8ed.js","6702","static/chunks/6702-07d2c1d4b5ee85d1.js","7515","static/chunks/7515-6533e3f4c74944ed.js","6480","static/chunks/6480-b6c8f5836b943902.js","3506","static/chunks/3506-639c9b819e6097ea.js","9359","static/chunks/9359-757c0d4b7d9389cf.js","943","static/chunks/943-e94be4a59502ba15.js","54","static/chunks/54-8b1b2030ec661343.js","3442","static/chunks/3442-b02f67c52bc21b33.js","7404","static/chunks/7404-9397f040ad174577.js","6407","static/chunks/6407-8c126658ecad0efb.js","6604","static/chunks/6604-a5aacf715d7c35f2.js","5453","static/chunks/5453-1ca2a3c9041340e6.js","1934","static/chunks/1934-980b926bb4ac4b99.js","7632","static/chunks/7632-517ed8a7e3cb4c62.js","240","static/chunks/240-9f1fd68e8226fff0.js","2628","static/chunks/app/%5Blocale%5D/(page-detail)/%5Bslug%5D/page-b6d371c09c458754.js"],"PageDetailContent",1]
+8:I[87071,[],"OutletBoundary"]
+9:"$Sreact.suspense"
 :HL["/_next/static/css/ae36995c6d570017.css","style"]
 :HL["/_next/static/css/e990d6bfce8f7934.css","style"]
 :HL["/_next/static/css/879c4fe73b6fcdc7.css","style"]
-3:T8f7,[Download PDF](/files/cv.pdf)
+3:T12df,[下载 PDF](/files/cv.pdf)
 
-## Education
+杨锟 · 南开大学数学科学学院 · 数学与应用数学（本科）· 绩点 4.00/4.00
 
-- 2023.09 — Present · **Nankai University**
-- 2020.09 — 2023.06 · Jinjiang No.1 Middle School (Senior High School)
-- 2017.09 — 2020.06 · Jinjiang No.1 Middle School (Middle School)
-- 2011.09 — 2017.06 · Jinjiang Experimental Primary School
+(+86) 135-0595-9998 · [nkuSherr1@nankai.edu.cn](mailto:nkuSherr1@nankai.edu.cn) · [nkuSherr1@gmail.com](mailto:nkuSherr1@gmail.com) · [GitHub](https://github.com/nkuSherr1) · [nkusherr1.online](https://nkusherr1.online/)
 
-## Awards
+## 教育
 
-- National Scholarship, **Tianjin, Dec. 2025**
-- Jiang Lifu Scholarship of Nankai University, **Second Place, Nov. 2025**
-- National College Students' Mathematical Modeling Contest, **Second Place, Oct. 2025**
-- The Mathematical Contest in Modeling (MCM/ICM), **Honorable Mention, May 2025**
-- Nankai University Gongneng Scholarship, **Tianjin, Oct. 2024**
-- The Examination for the National Senior High School’s Mathematical Competition, **First Prize, Oct. 2022**
-- The Top Talents in “Elite Program for Senior High School Students”, Direction: **Mathematics, Xiamen University, Jan. 2021**
-- National Olympiad in Informatics in Provinces, **First Prize, Dec. 2020**
-- 2016 World Robot Olympiad (WRO) China Final, **Second Place, Aug. 2016**
+- 2023.09 — 今 · **南开大学数学科学学院**，数学与应用数学，绩点 4.00/4.00
+- 2020.09 — 2023.06 · 晋江第一中学（高中）
+- 2017.09 — 2020.06 · 晋江第一中学（初中）
+- 2011.09 — 2017.06 · 晋江市实验小学
 
-## Courses and Seminars
+## 科研
+
+- 2025.09 — 今 · 图论方向课题，艾江东老师课题组。把流形上的问题离散到图上，包括图上 Steklov 特征值、离散分析与极值图论。
+- 在投：[Effect of edge-stretching on Steklov eigenvalues and sharp Steklov eigenvalue bounds on leaf-boundary trees](https://arxiv.org/abs/2603.26251)，Jiangdong Ai, Yizhe Ji, Xiaopan Lian, Kun Yang。站内页：[Steklov on Trees](/research/edge-stretching-steklov)。
+- 研究兴趣：极值图论、Ramsey 理论、加性组合、图神经网络、组合优化。
+
+## 项目
+
+- 2024.09 — 2026.06 · 国家级大学生创新训练项目「破局农民工就业难——代际视角下的农民工就业问题与民生现状研究」，核心成员，负责数理模型。提前一年结项，获南开大学创新创业训练计划特等奖。相关论文获 2025 年全国高校国家经济学基础人才培养基地工作会议优秀论文。
+- 2025 · 暑期社会实践，南开大学“师生四同”十佳课题、优秀团队标兵。
+- 2026 · 数学科学学院“数惠自然”实践队，西藏林芝、拉萨，项目推选至校级评选。
+
+## 荣誉
+
+- 国家奖学金，**2025.12**
+- 南开大学姜立夫奖学金二等奖，**2025.11**
+- “挑战杯”全国大学生课外学术科技作品竞赛全国二等奖，**2025**
+- 高教社杯全国大学生数学建模竞赛全国二等奖，**2025.10**
+- 南开大学创新创业训练计划特等奖，**2026**
+- MCM/ICM **M 奖，2026**；**H 奖，2025.05**
+- 南开大学第七届“校长杯”创新创业大赛一等奖，**2025**
+- 第十八届“挑战杯”天津市大学生课外学术科技作品竞赛一等奖，**2025**
+- 南开大学季陶达经济论文奖竞赛一等奖，**2025**
+- 全国高校国家经济学基础人才培养基地工作会议优秀论文，**2025**
+- 南开大学大学生数学建模竞赛银奖，**2025**
+- 全国大学生数学竞赛省级二等奖，**2024、2025**
+- 南开大学三好学生，**2024、2025**
+- 南开大学公能奖学金，**2024.10**
+- 全国高中数学联赛一等奖，**2022.10**
+- 厦门大学“精英计划”数学方向，**2021.01**
+- 全国青少年信息学奥林匹克联赛省级一等奖，**2020.12**
+- 世界机器人奥林匹克中国区总决赛二等奖，**2016.08**
+
+## 课程与讨论班
 
 ### Fall 2025
 
@@ -41,7 +66,19 @@
 
 **Seminars**
 
+- Extremal set theory — Jiangdong Ai
 - Steklov Problem — Jiangdong Ai, Yizhe Ji
+
+### Spring 2026
+
+**Seminars**
+
+- Extremal graph theory — Jiangdong Ai
+- Discrete analysis — Jiangdong Ai
+
+**Teaching**
+
+- Teaching assistant, Probability Theory — Yiming Jiang
 
 ### Spring 2025
 
@@ -81,5 +118,15 @@
 ### Fall 2023
 
 - Mathematical Analysis I — Huagui Duan, Fusheng Lv
-- Advanced Algebra and Analytic Geometry 2-1 — Libing Huang, Ning Li0:{"buildId":"yk-Dt0cgQzojHP1kQHCgT","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kicker":"Curriculum","title":"CV","subtitle":"Curriculum vitae","text":"$3"}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ae36995c6d570017.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/879c4fe73b6fcdc7.css","precedence":"next"}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
-6:null
+- Advanced Algebra and Analytic Geometry 2-1 — Libing Huang, Ning Li
+
+相关核心课成绩为 A：离散优化、图论、现代图论、泛函分析、微分几何、运筹学、数理方程、数值分析、常微分方程、概率论。修过的课都不低于 A-，本学年满绩。
+
+## 其他
+
+英语 CET-4、CET-6 均已通过。班长（2024 至今）；学院迎新志愿负责人；2025 年院级优秀团干部、优秀学生助管。笔记、文章和定理的连接见 [星图](/atlas/)。0:{"buildId":"EiOW9CWv76Sjeh0dqJm_C","rsc":["$","$1","c",{"children":[["$","$L2",null,{"kicker":"Curriculum","title":"简历","subtitle":"杨锟","text":"$3"}],["$L4","$L5","$L6"],"$L7"]}],"loading":null,"isPartial":false}
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ae36995c6d570017.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/e990d6bfce8f7934.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/879c4fe73b6fcdc7.css","precedence":"next"}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null
