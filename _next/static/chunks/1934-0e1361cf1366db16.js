@@ -57,7 +57,7 @@
 
 ## 其他
 
-英语 CET-4、CET-6 均已通过。2024 年起担任班长，2025 年院级优秀团干部、优秀学生助管，学院迎新志愿负责人。2026 春担任概率论助教（江一鸣）。修过的课都不低于 A-，本学年满绩。笔记、文章和定理怎样连在一起，可以在 [星图](/atlas/) 里转着看。
+英语 CET-4、CET-6 均已通过。2024 年起担任班长，2025 年院级优秀团干部、优秀学生助管，学院迎新志愿负责人。2026 春担任概率论助教（江一鸣）。修过的课都不低于 A-，本学年满绩。笔记、文章和定理怎样连在一起，可以在 [Atlas](/atlas/) 里转着看。
 `.trim()},{id:"page-notes",slug:"course-notes",title:"Notes",subtitle:"Course notes",order:2,created:"2024-01-01T00:00:00.000Z",modified:"2026-08-17T00:00:00.000Z",text:`
 Course notes also appear in the **Notes** timeline. PDF originals are linked below.
 
@@ -140,7 +140,7 @@ Course notes also appear in the **Notes** timeline. PDF originals are linked bel
 [Gowers-style notes (PDF)](/files/Grade4/Additive-Combinatorics-Gowers-Notes.pdf)
 
 [Sequence / Szemer\xe9di notes (PDF)](/files/Grade4/Additive-Combinatorics-Sequence-Notes.pdf) — 2026 summer.
-`.trim()},{id:"page-cv",slug:"cv",title:"简历",subtitle:"Sherr1",order:3,created:"2024-01-01T00:00:00.000Z",modified:"2026-08-17T00:00:00.000Z",text:`
+`.trim()},{id:"page-cv",slug:"cv",title:"CV",subtitle:"Sherr1",order:3,created:"2024-01-01T00:00:00.000Z",modified:"2026-08-17T00:00:00.000Z",text:`
 南开大学数学科学学院 \xb7 数学与应用数学（本科）
 
 (+86) 135-0595-9998 \xb7 [nkuSherr1@nankai.edu.cn](mailto:nkuSherr1@nankai.edu.cn) \xb7 [nkuSherr1@gmail.com](mailto:nkuSherr1@gmail.com) \xb7 [GitHub](https://github.com/nkuSherr1) \xb7 [nkusherr1.online](https://nkusherr1.online/)
@@ -258,7 +258,7 @@ Course notes also appear in the **Notes** timeline. PDF originals are linked bel
 
 ## 其他
 
-英语 CET-4、CET-6 均已通过。班长（2024 至今）；学院迎新志愿负责人；2025 年院级优秀团干部、优秀学生助管。笔记、文章和定理的连接见 [星图](/atlas/)。
+英语 CET-4、CET-6 均已通过。班长（2024 至今）；学院迎新志愿负责人；2025 年院级优秀团干部、优秀学生助管。笔记、文章和定理的连接见 [Atlas](/atlas/)。
 `.trim()},{id:"page-message",slug:"message",title:"Message",subtitle:"Leave a note",order:4,created:"2024-01-01T00:00:00.000Z",modified:"2026-08-17T00:00:00.000Z",text:"If you would like to get in touch, write to [nkuSherr1@nankai.edu.cn](mailto:nkuSherr1@nankai.edu.cn), or find me on [GitHub](https://github.com/nkuSherr1) and [Zhihu](https://www.zhihu.com/people/yang-kun-37-58)."}].map(e=>({...e,images:[],allowComment:"message"===e.slug,commentsIndex:0,type:"md"})),f=[{id:"topic-course",slug:"course",name:"Course",description:"Lecture notes from courses at Nankai.",introduce:"Course notes",icon:null,created:"2024-07-01T00:00:00.000Z",createdAt:"2024-07-01T00:00:00.000Z"},{id:"topic-seminar",slug:"seminar",name:"Seminar",description:"Reading group and seminar notes.",introduce:"Seminar notes",icon:null,created:"2025-11-01T00:00:00.000Z",createdAt:"2025-11-01T00:00:00.000Z"},{id:"topic-journal",slug:"journal",name:"Journal",description:"Short notes and introductions.",introduce:"Journal",icon:null,created:"2024-07-18T00:00:00.000Z",createdAt:"2024-07-18T00:00:00.000Z"}];function w(e){let a=f.find(a=>a.slug===e.topic)||null;return{id:`note-${e.nid}`,nid:e.nid,title:e.title,created:e.created,modified:e.created,text:e.text,mood:e.mood||"happy",weather:"",bookmark:e.bookmark??!0,isPublished:!0,hasPassword:!1,password:null,location:"Nankai University",slug:e.slug,topic:a,topicId:a?.id||null}}let k=[w({nid:11,title:"Matroid Theory",created:"2026-09-25T12:00:00.000Z",text:`
 **Matroid Theory** notes, arranged from Federico Ardila's 2007 lectures.
 
