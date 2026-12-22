@@ -44,15 +44,46 @@ css.textContent=`
 .ky-dir{margin-top:28px;column-gap:18px}
 }
 @media(max-width:520px){.ky-links{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.ky-links a{justify-content:center;border:1px solid var(--ky-line);border-radius:8px}.ky-links a:first-child{padding:0;gap:5px}.home-hero .group:has(.hero-name) h1{font-size:clamp(22px,6vw,30px)!important}}
-@media print{.ky-back{display:none}}
+ .ky-course-detail{display:none!important}.ky-related,.ky-notes,.ky-feature,.ky-print{line-height:1.7}.ky-notes a:hover,.ky-feature a:hover{text-decoration:underline}article .katex-display,article pre{max-width:100%;overflow-x:auto;padding-block:.4em}@media print{.ky-print,.chess-backdrop,footer,header:not(article header),.ky-back{display:none}}
 `
 document.head.append(css)
-const links=[['Research','research'],['CV','cv'],['Articles','posts'],['Notes','notes'],['Atlas','atlas'],['About','about'],['Theorems','theorems'],['Course PDFs','course-notes'],['Projects','projects'],['Timeline','timeline'],['Quant','stock-research'],['Quotes','says'],['Friends','friends'],['Message','message']]
+const links=[['Research','research'],['CV','cv'],['Articles','posts'],['Notes','notes'],['Atlas','atlas'],['About','about'],['Theorems','theorems'],['Course PDFs','course-notes'],['Projects','projects'],['Timeline','timeline'],['Quant','stock-research'],['Quotes','says'],['Friends','friends'],['Message','message'],['Search · ⌘ K','search'],['Coursework','coursework']]
+function academic(main){
+const path=location.pathname.replace(/\/?$/,'/')
+const paper='/research/edge-stretching-steklov/'
+const notes='/posts/research/'
+function add(parent,cls,html,position='beforeend'){
+ if(!parent||parent.querySelector('.'+cls))return
+ parent.insertAdjacentHTML(position,'<section class="'+cls+' my-6">'+html+'</section>')
+}
+const library='<h2 class="index-section-heading">Research notes</h2><ul class="mt-3 space-y-2"><li><a href="'+notes+'steklov-local-variation/">通有 Steklov 特征函数与边权的局部变分</a></li><li><a href="'+notes+'steklov-generic-properties/">图上 Steklov 特征函数的通有性质</a></li><li><a href="'+notes+'graph-highway-metric/">从带权图到流形测地线</a></li></ul>'
+const entry=main.querySelector('.index-page')
+if(path==='/research/'&&entry){
+ add(entry,'ky-notes',library+'<h2 class="index-section-heading mt-6">Research interests</h2><p>Extremal graph theory, additive combinatorics and Steklov eigenvalues on graphs.</p>')
+}
+if(path===paper&&entry){
+ add(entry,'ky-paper','<a class="text-accent" href="https://arxiv.org/bibtex/2603.26251">BibTeX ↗</a>'+library.split('<li><a href="'+notes+'graph-highway-metric/')[0]+'</ul>')
+}
+if(path.startsWith(notes)&&main.querySelector('article.article-prose')){
+ add(main.querySelector('article.article-prose'),'ky-related','<a class="text-accent" href="/research/">← Research notes</a>'+(path.includes('/steklov-')?'　<a class="text-accent" href="'+paper+'">Steklov preprint ↗</a>':''))
+}
+if(path==='/cv/'&&main.querySelector('#main-content-render')){
+ const cv=main.querySelector('#main-content-render')
+ add(cv,'ky-print','<button type="button" class="text-accent">Print / Save PDF</button>　<a href="/coursework/">Coursework & seminars →</a>','afterbegin')
+ cv.querySelector('.ky-print button').onclick=()=>window.print()
+ const start=cv.querySelector('[id="4__courses-and-seminars"]')
+ if(start&&cv.querySelector('[id="11__other"]'))for(let el=start;el&&el.id!=='11__other';el=el.nextElementSibling)el.classList.add('ky-course-detail')
+}
+if(main.querySelector('.home-hero')&&main.querySelector('.recent-writing')){
+ add(main.querySelector('.recent-writing'),'ky-feature','<h2 class="index-section-heading">Selected research</h2><p class="mt-3"><a href="'+paper+'">Effect of edge-stretching on Steklov eigenvalues and sharp Steklov eigenvalue bounds on leaf–boundary trees</a></p><small>Preprint · 2026　<a href="https://arxiv.org/abs/2603.26251">arXiv ↗</a></small>','afterbegin')
+}
+}
 function render(){
 for(const el of document.querySelectorAll('.header--grid__logo span,footer a'))if(el.textContent==='Sherr1')el.textContent='sherr1'
 if(document.title.includes('Sherr1'))document.title=document.title.replaceAll('Sherr1','sherr1')
 const main=document.querySelector('main.fill-content')
 if(!main)return
+academic(main)
 const hero=main.querySelector('.home-hero')
 if(!hero){
  if(location.pathname!=='/'&&!main.querySelector('.ky-back')){
@@ -73,6 +104,6 @@ for(const [el,cls,label,items] of [[stats,'ky-links','Main navigation',links.sli
  el.before(nav)
 }
 }
-function start(){render();let pending=false;new MutationObserver(()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;render()})}}).observe(document.body,{childList:true,subtree:true})}
+function start(){document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();e.stopImmediatePropagation();location.href='/search/'}},true);render();let pending=false;new MutationObserver(()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;render()})}}).observe(document.body,{childList:true,subtree:true})}
 if(document.readyState==='complete')start();else window.addEventListener('load',start,{once:true})
 })()
