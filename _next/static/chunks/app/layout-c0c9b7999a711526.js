@@ -49,6 +49,8 @@ css.textContent=`
 document.head.append(css)
 const links=[['Research','research'],['CV','cv'],['Articles','posts'],['Notes','notes'],['Atlas','atlas'],['About','about'],['Theorems','theorems'],['Course PDFs','course-notes'],['Projects','projects'],['Timeline','timeline'],['Quant','stock-research'],['Quotes','says'],['Friends','friends'],['Message','message']]
 function render(){
+for(const el of document.querySelectorAll('.header--grid__logo span,footer a'))if(el.textContent==='Sherr1')el.textContent='sherr1'
+if(document.title.includes('Sherr1'))document.title=document.title.replaceAll('Sherr1','sherr1')
 const main=document.querySelector('main.fill-content')
 if(!main)return
 const hero=main.querySelector('.home-hero')
@@ -60,7 +62,7 @@ if(!hero){
 main.querySelector('.ky-back')?.remove()
 const stats=hero.querySelector('.hero-stats'),activity=main.querySelector('.home-activity')
 if(stats&&!hero.querySelector('.ky-links')){
- const id=document.createElement('div');id.className='ky-id';id.textContent='Kun Yang  ·  杨锟   /   Nankai University'
+ const id=document.createElement('div');id.className='ky-id';id.textContent='sherr1   /   Nankai University'
  stats.parentElement.prepend(id)
 }
 for(const [el,cls,label,items] of [[stats,'ky-links','Main navigation',links.slice(0,6)],[activity,'ky-dir','Explore',links.slice(6)]]){
