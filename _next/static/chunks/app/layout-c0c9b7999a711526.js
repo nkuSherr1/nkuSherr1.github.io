@@ -78,7 +78,7 @@ if(main.querySelector('.home-hero')&&main.querySelector('.recent-writing')){
  add(main.querySelector('.recent-writing'),'ky-feature','<h2 class="index-section-heading">Selected research</h2><p class="mt-3"><a href="'+paper+'">Effect of edge-stretching on Steklov eigenvalues and sharp Steklov eigenvalue bounds on leaf–boundary trees</a></p><small>Preprint · 2026　<a href="https://arxiv.org/abs/2603.26251">arXiv ↗</a></small>','afterbegin')
 }
 }
-function render(){
+function render(){for(const player of document.querySelectorAll('.site-player:not([hidden])')){player.hidden=true;player.querySelector('audio')?.pause()}
 for(const el of document.querySelectorAll('.header--grid__logo span,footer a'))if(el.textContent==='Sherr1')el.textContent='sherr1'
 if(document.title.includes('Sherr1'))document.title=document.title.replaceAll('Sherr1','sherr1')
 const main=document.querySelector('main.fill-content')
