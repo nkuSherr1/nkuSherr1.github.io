@@ -44,10 +44,10 @@ css.textContent=`
 .ky-dir{margin-top:28px;column-gap:18px}
 }
 @media(max-width:520px){.ky-links{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.ky-links a{justify-content:center;border:1px solid var(--ky-line);border-radius:8px}.ky-links a:first-child{padding:0;gap:5px}.home-hero .group:has(.hero-name) h1{font-size:clamp(22px,6vw,30px)!important}}
- .ky-course-detail{display:none!important}.ky-related,.ky-notes,.ky-feature,.ky-print{line-height:1.7}.ky-notes a:hover,.ky-feature a:hover{text-decoration:underline}article .katex-display,article pre{max-width:100%;overflow-x:auto;padding-block:.4em}@media print{.ky-print,.chess-backdrop,footer,header:not(article header),.ky-back{display:none}}
+ .ky-course-detail{display:none!important}.ky-related,.ky-notes,.ky-feature,.ky-print{line-height:1.7}.ky-notes a:hover,.ky-feature a:hover{text-decoration:underline}article table{display:block;max-width:100%;overflow-x:auto}article math[display=block]{max-width:100%;overflow-x:auto}article .katex-display,article pre{max-width:100%;overflow-x:auto;padding-block:.4em}@media print{.ky-print,.chess-backdrop,footer,header:not(article header),.ky-back{display:none}}
 `
 document.head.append(css)
-const links=[['Research','research'],['CV','cv'],['Articles','posts'],['Notes','notes'],['Atlas','atlas'],['About','about'],['Theorems','theorems'],['Course PDFs','course-notes'],['Projects','projects'],['Timeline','timeline'],['Quant','stock-research'],['Quotes','says'],['Friends','friends'],['Message','message'],['Search · ⌘ K','search'],['Coursework','coursework']]
+const links=[['Research','research'],['CV','cv'],['Articles','posts'],['Notes','notes'],['Atlas','atlas'],['About','about'],['Theorems','theorems'],['Course PDFs','course-notes'],['Projects','projects'],['Timeline','timeline'],['Quant','stock-research'],['Quotes','says'],['Friends','friends'],['Message','message'],['Search · ⌘ K','search'],['Coursework','coursework'],['Proof paths','atlas/reader']]
 function academic(main){
 const path=location.pathname.replace(/\/?$/,'/')
 const paper='/research/edge-stretching-steklov/'
@@ -78,7 +78,10 @@ if(main.querySelector('.home-hero')&&main.querySelector('.recent-writing')){
  add(main.querySelector('.recent-writing'),'ky-feature','<h2 class="index-section-heading">Selected research</h2><p class="mt-3"><a href="'+paper+'">Effect of edge-stretching on Steklov eigenvalues and sharp Steklov eigenvalue bounds on leaf–boundary trees</a></p><small>Preprint · 2026　<a href="https://arxiv.org/abs/2603.26251">arXiv ↗</a></small>','afterbegin')
 }
 }
-function render(){for(const player of document.querySelectorAll('.site-player:not([hidden])')){player.hidden=true;player.querySelector('audio')?.pause()}
+function render(){
+const viewport=document.querySelector('meta[name="viewport"]')
+if(viewport&&/user-scalable=no|maximum-scale=1/.test(viewport.content))viewport.content='width=device-width, initial-scale=1'
+for(const player of document.querySelectorAll('.site-player:not([hidden])')){player.hidden=true;player.querySelector('audio')?.pause()}
 for(const el of document.querySelectorAll('.header--grid__logo span,footer a'))if(el.textContent==='Sherr1')el.textContent='sherr1'
 if(document.title.includes('Sherr1'))document.title=document.title.replaceAll('Sherr1','sherr1')
 const main=document.querySelector('main.fill-content')
