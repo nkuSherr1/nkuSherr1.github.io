@@ -5,16 +5,13 @@
 :HL["/_next/static/css/ae36995c6d570017.css","style"]
 :HL["/_next/static/css/e990d6bfce8f7934.css","style"]
 :HL["/_next/static/css/879c4fe73b6fcdc7.css","style"]
-3:T13a7,School of Mathematical Sciences, Nankai University · Mathematics and Applied Mathematics (undergraduate)
+3:T12a4,School of Mathematical Sciences, Nankai University · Mathematics and Applied Mathematics (undergraduate)
 
-(+86) 135-0595-9998 · [nkuSherr1@nankai.edu.cn](mailto:nkuSherr1@nankai.edu.cn) · [nkuSherr1@gmail.com](mailto:nkuSherr1@gmail.com) · [GitHub](https://github.com/nkuSherr1) · [nkusherr1.online](https://nkusherr1.online/)
+[nkuSherr1@nankai.edu.cn](mailto:nkuSherr1@nankai.edu.cn) · [GitHub](https://github.com/nkuSherr1) · [nkusherr1.online](https://nkusherr1.online/)
 
 ## Education
 
 - 2023.09 — present · **School of Mathematical Sciences, Nankai University**, Mathematics and Applied Mathematics
-- 2020.09 — 2023.06 · Jinjiang No. 1 High School
-- 2017.09 — 2020.06 · Jinjiang No. 1 High School, junior division
-- 2011.09 — 2017.06 · Jinjiang Experimental Primary School
 
 ## Research
 
